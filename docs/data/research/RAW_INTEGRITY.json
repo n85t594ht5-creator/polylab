@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-29T13:39:38Z",
+ "checked_at": "2026-11-29T22:06:28Z",
  "phase": "after",
  "days": {
   "2026-08-28": {
@@ -840,18 +840,18 @@
    "previous_raw_rows": null
   },
   "2026-11-29": {
-   "raw_rows": 616,
+   "raw_rows": 872,
    "raw_present": true,
    "raw_truncated": false,
-   "aggregate_snapshots": 376,
+   "aggregate_snapshots": 616,
    "status": "OK",
    "completeness": 1.0,
    "previous_raw_rows": null
   }
  },
- "total_raw_rows": 616,
- "total_aggregate_snapshots": 204111,
- "completeness": 0.003,
+ "total_raw_rows": 872,
+ "total_aggregate_snapshots": 204351,
+ "completeness": 0.0043,
  "issues": [],
  "legacy": [
   "2026-08-28: raw отсутствует (0 в агрегате)",
@@ -954,20 +954,20 @@
  "legacy_verdict": "LEGACY_INCOMPLETE",
  "history": [
   {
-   "at": "2026-11-29T13:14:38Z",
+   "at": "2026-11-29T21:41:27Z",
    "phase": "before",
-   "completeness": 0.0018,
-   "verdict": "OK",
-   "total_raw": 376,
-   "total_agg": 204111
-  },
-  {
-   "at": "2026-11-29T13:39:38Z",
-   "phase": "after",
    "completeness": 0.003,
    "verdict": "OK",
    "total_raw": 616,
-   "total_agg": 204111
+   "total_agg": 204351
+  },
+  {
+   "at": "2026-11-29T22:06:28Z",
+   "phase": "after",
+   "completeness": 0.0043,
+   "verdict": "OK",
+   "total_raw": 872,
+   "total_agg": 204351
   }
  ]
 }
