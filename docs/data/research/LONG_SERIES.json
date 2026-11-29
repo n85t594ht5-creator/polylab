@@ -1,7 +1,7 @@
 {
  "validator_version": "1",
  "source": "REAL",
- "checked_at": "2026-11-29T07:20:48Z",
+ "checked_at": "2026-11-29T17:46:31Z",
  "days": 94,
  "issues": [],
  "per_day": {
@@ -1553,42 +1553,44 @@
    }
   },
   "2026-11-29": {
-   "snapshots": 376,
-   "valid": 376,
+   "snapshots": 616,
+   "valid": 580,
    "quality": {
-    "DEGRADED": 139,
-    "GOOD": 111,
-    "INCOMPLETE": 126
+    "DEGRADED": 217,
+    "GOOD": 179,
+    "INCOMPLETE": 184,
+    "INVALID": 36
    },
    "raw_present": true,
    "raw_truncated": false,
    "raw_incomplete_on_rebuild": false,
    "cut_gaps": {
-    "entry_bucket": 73
+    "entry_bucket": 141,
+    "move_bucket": 36
    }
   }
  },
  "totals": {
-  "snapshots": 204111,
-  "valid": 188709,
+  "snapshots": 204351,
+  "valid": 188913,
   "valid_share": 0.9245,
   "quality": {
-   "DEGRADED": 55907,
-   "GOOD": 80004,
-   "INCOMPLETE": 51689,
-   "INVALID": 15402,
+   "DEGRADED": 55985,
+   "GOOD": 80072,
+   "INCOMPLETE": 51747,
+   "INVALID": 15438,
    "STALE": 1109
   },
   "windows": {
-   "15m": 91590,
-   "5m": 110713,
+   "15m": 91646,
+   "5m": 110897,
    "60m": 1808
   },
   "assets": {
-   "BTC": 51139,
-   "ETH": 51004,
-   "SOL": 50994,
-   "XRP": 50974
+   "BTC": 51199,
+   "ETH": 51064,
+   "SOL": 51054,
+   "XRP": 51034
   },
   "unique_markets": 0,
   "duplicate_ids": 0,
@@ -1596,15 +1598,15 @@
   "truncated_days": 0,
   "incomplete_rebuild_days": 87,
   "feature_availability_share": {
-   "acceleration": 0.6661,
+   "acceleration": 0.666,
    "book_ts_up": 1.0,
-   "depth_10_up": 0.6963,
-   "depth_1_up": 0.8601,
+   "depth_10_up": 0.6962,
+   "depth_1_up": 0.86,
    "imbalance_up": 0.7208,
    "liquidity": 1.0,
    "market_volume": 0.0,
    "spread_up": 0.7208,
-   "volatility": 0.7414
+   "volatility": 0.7413
   }
  },
  "verdict": "OK",
@@ -1624,7 +1626,7 @@
   {
    "day": "2026-11-29",
    "status": "RAW_NOT_LOCAL",
-   "stored_snapshots": 376,
+   "stored_snapshots": 616,
    "note": "raw в артефакте; сохранённый агрегат — источник истины"
   }
  ]
