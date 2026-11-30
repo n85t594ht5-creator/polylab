@@ -1,8 +1,8 @@
 {
  "validator_version": "1",
  "source": "REAL",
- "checked_at": "2026-11-30T00:08:06Z",
- "days": 94,
+ "checked_at": "2026-11-30T08:12:49Z",
+ "days": 95,
  "issues": [],
  "per_day": {
   "2026-08-28": {
@@ -1563,60 +1563,69 @@
    },
    "raw_present": true,
    "raw_truncated": false,
-   "raw_incomplete_on_rebuild": false,
+   "raw_incomplete_on_rebuild": true,
    "cut_gaps": {
     "entry_bucket": 175,
     "move_bucket": 36
    }
+  },
+  "2026-11-30": {
+   "snapshots": 880,
+   "valid": 880,
+   "quality": {
+    "DEGRADED": 157,
+    "GOOD": 556,
+    "INCOMPLETE": 167
+   },
+   "raw_present": true,
+   "raw_truncated": false,
+   "raw_incomplete_on_rebuild": false,
+   "cut_gaps": {
+    "entry_bucket": 80
+   }
   }
  },
  "totals": {
-  "snapshots": 204607,
-  "valid": 189169,
-  "valid_share": 0.9245,
+  "snapshots": 205487,
+  "valid": 190049,
+  "valid_share": 0.9249,
   "quality": {
-   "DEGRADED": 56088,
-   "GOOD": 80129,
-   "INCOMPLETE": 51843,
+   "DEGRADED": 56245,
+   "GOOD": 80685,
+   "INCOMPLETE": 52010,
    "INVALID": 15438,
    "STALE": 1109
   },
   "windows": {
-   "15m": 91710,
-   "5m": 111089,
-   "60m": 1808
+   "15m": 91994,
+   "5m": 111329,
+   "60m": 2164
   },
   "assets": {
-   "BTC": 51263,
-   "ETH": 51128,
-   "SOL": 51118,
-   "XRP": 51098
+   "BTC": 51483,
+   "ETH": 51348,
+   "SOL": 51338,
+   "XRP": 51318
   },
   "unique_markets": 0,
   "duplicate_ids": 0,
-  "raw_present_days": 91,
+  "raw_present_days": 92,
   "truncated_days": 0,
-  "incomplete_rebuild_days": 87,
+  "incomplete_rebuild_days": 88,
   "feature_availability_share": {
-   "acceleration": 0.6659,
+   "acceleration": 0.6665,
    "book_ts_up": 1.0,
-   "depth_10_up": 0.6963,
-   "depth_1_up": 0.86,
-   "imbalance_up": 0.7206,
+   "depth_10_up": 0.6966,
+   "depth_1_up": 0.8602,
+   "imbalance_up": 0.721,
    "liquidity": 1.0,
    "market_volume": 0.0,
-   "spread_up": 0.7206,
-   "volatility": 0.7413
+   "spread_up": 0.721,
+   "volatility": 0.7417
   }
  },
  "verdict": "OK",
  "rebuild": [
-  {
-   "day": "2026-11-27",
-   "status": "RAW_NOT_LOCAL",
-   "stored_snapshots": 536,
-   "note": "raw в артефакте; сохранённый агрегат — источник истины"
-  },
   {
    "day": "2026-11-28",
    "status": "RAW_NOT_LOCAL",
@@ -1627,6 +1636,12 @@
    "day": "2026-11-29",
    "status": "RAW_NOT_LOCAL",
    "stored_snapshots": 872,
+   "note": "raw в артефакте; сохранённый агрегат — источник истины"
+  },
+  {
+   "day": "2026-11-30",
+   "status": "RAW_NOT_LOCAL",
+   "stored_snapshots": 880,
    "note": "raw в артефакте; сохранённый агрегат — источник истины"
   }
  ]
