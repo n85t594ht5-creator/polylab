@@ -1,29 +1,28 @@
 {
- "snapshots": 736,
+ "snapshots": 464,
  "duplicates": 0,
- "markets": 36,
+ "markets": 32,
  "assets": 4,
  "by_window": {
-  "15m": 208,
   "5m": 240,
-  "60m": 288
+  "15m": 208,
+  "60m": 16
  },
  "quality": {
-  "DEGRADED": 183,
-  "INCOMPLETE": 251,
-  "GOOD": 302
+  "DEGRADED": 156,
+  "INCOMPLETE": 110,
+  "GOOD": 198
  },
- "latency_events": 736,
- "moves": 31,
+ "latency_events": 464,
+ "moves": 32,
  "ref_missing": 0,
  "latency_quality": {
-  "LOW": 724,
-  "MEDIUM": 12
+  "LOW": 464
  },
  "stale": 0,
- "incomplete": 251,
+ "incomplete": 110,
  "parity": {
-  "checked": 736,
+  "checked": 464,
   "up_mismatch": 0,
   "dn_mismatch": 0,
   "up_missing_live": 0,
@@ -34,14 +33,14 @@
   "signal_row_incomplete": 0
  },
  "api": {
-  "requests": 2036,
+  "requests": 1480,
   "failures": 0,
   "retries": 0,
-  "latency_median_ms": 157.6,
-  "latency_max_ms": 433.2
+  "latency_median_ms": 150.2,
+  "latency_max_ms": 794.2
  },
  "shadow": {
-  "snapshots": 152685,
+  "snapshots": 153149,
   "signals": 274,
   "accepted": 67,
   "reduced": 0,
@@ -61,33 +60,33 @@
  "storage": {
   "raw/dna": {
    "files": 1,
-   "bytes": 102198
+   "bytes": 71628
   },
   "raw/latency": {
    "files": 1,
-   "bytes": 140566
+   "bytes": 88511
   },
   "moves": {
    "files": 90,
-   "bytes": 1352198
+   "bytes": 1322917
   },
   "agg": {
-   "files": 97,
-   "bytes": 478195
+   "files": 98,
+   "bytes": 482969
   },
   "state": {
    "files": 3,
-   "bytes": 14436
+   "bytes": 9268
   },
-  "total_bytes": 2087593,
-  "git_tracked_bytes": 1844829,
-  "artifact_bytes": 242764
+  "total_bytes": 1975293,
+  "git_tracked_bytes": 1815154,
+  "artifact_bytes": 160139
  },
- "ids_pruned": 696,
- "ids_kept": 736,
+ "ids_pruned": 736,
+ "ids_kept": 464,
  "duplicates_store": 0,
- "restored_ids": 696,
+ "restored_ids": 736,
  "run_sec": 1500,
  "sample_sec": 15,
- "finished_at": "2026-12-02T06:07:03.631918+00:00"
+ "finished_at": "2026-12-03T07:25:05.941683+00:00"
 }
