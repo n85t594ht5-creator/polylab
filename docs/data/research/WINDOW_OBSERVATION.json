@@ -1,14 +1,6 @@
 {
  "observations": [
   {
-   "at": "2026-10-03T21:12:16Z",
-   "markets": 20,
-   "windows": {
-    "15m": 5,
-    "5m": 15
-   }
-  },
-  {
    "at": "2026-10-03T23:46:15Z",
    "markets": 10,
    "windows": {
@@ -1510,6 +1502,11 @@
    "windows": {
     "5m": 5
    }
+  },
+  {
+   "at": "2026-12-05T20:26:09Z",
+   "markets": 0,
+   "windows": {}
   }
  ],
  "windows_ever_seen": {
@@ -1525,66 +1522,15 @@
   "SOL",
   "XRP"
  ],
- "last_seen_examples": {
-  "5m": "btc-updown-5m-1796471400"
- },
- "last_detail": [
-  {
-   "asset": "SOL",
-   "window": "5m",
-   "market_id": "7574045",
-   "slug": "sol-updown-5m-1796471400",
-   "start": "2026-12-05T11:50:00+00:00",
-   "end": "2026-12-05T11:55:00+00:00"
-  },
-  {
-   "asset": "ETH",
-   "window": "5m",
-   "market_id": "7574047",
-   "slug": "eth-updown-5m-1796471400",
-   "start": "2026-12-05T11:50:00+00:00",
-   "end": "2026-12-05T11:55:00+00:00"
-  },
-  {
-   "asset": "DOGE",
-   "window": "5m",
-   "market_id": "7574048",
-   "slug": "doge-updown-5m-1796471400",
-   "start": "2026-12-05T11:50:00+00:00",
-   "end": "2026-12-05T11:55:00+00:00"
-  },
-  {
-   "asset": "XRP",
-   "window": "5m",
-   "market_id": "7574051",
-   "slug": "xrp-updown-5m-1796471400",
-   "start": "2026-12-05T11:50:00+00:00",
-   "end": "2026-12-05T11:55:00+00:00"
-  },
-  {
-   "asset": "BTC",
-   "window": "5m",
-   "market_id": "7574052",
-   "slug": "btc-updown-5m-1796471400",
-   "start": "2026-12-05T11:50:00+00:00",
-   "end": "2026-12-05T11:55:00+00:00"
-  }
- ],
+ "last_seen_examples": {},
+ "last_detail": [],
  "observation_window": {
-  "first": "2026-10-03T21:12:16Z",
-  "last": "2026-12-05T11:52:22Z",
+  "first": "2026-10-03T23:46:15Z",
+  "last": "2026-12-05T20:26:09Z",
   "count": 201
  },
- "observation_span_hours": 1502.67,
- "assets_by_window": {
-  "5m": [
-   "BTC",
-   "DOGE",
-   "ETH",
-   "SOL",
-   "XRP"
-  ]
- },
+ "observation_span_hours": 1508.67,
+ "assets_by_window": {},
  "total_observations": 201,
  "status_60m": "OBSERVED",
  "note_60m": "60-минутные окна наблюдались"
