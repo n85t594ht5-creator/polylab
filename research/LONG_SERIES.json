@@ -1,7 +1,7 @@
 {
  "validator_version": "1",
  "source": "REAL",
- "checked_at": "2026-12-06T11:49:37Z",
+ "checked_at": "2026-12-06T20:27:37Z",
  "days": 101,
  "issues": [],
  "per_day": {
@@ -1662,42 +1662,42 @@
    }
   },
   "2026-12-06": {
-   "snapshots": 452,
-   "valid": 452,
+   "snapshots": 752,
+   "valid": 752,
    "quality": {
-    "DEGRADED": 128,
-    "GOOD": 168,
-    "INCOMPLETE": 156
+    "DEGRADED": 213,
+    "GOOD": 277,
+    "INCOMPLETE": 262
    },
    "raw_present": true,
    "raw_truncated": false,
    "raw_incomplete_on_rebuild": false,
    "cut_gaps": {
-    "entry_bucket": 123
+    "entry_bucket": 145
    }
   }
  },
  "totals": {
-  "snapshots": 209983,
-  "valid": 194531,
-  "valid_share": 0.9264,
+  "snapshots": 210283,
+  "valid": 194831,
+  "valid_share": 0.9265,
   "quality": {
-   "DEGRADED": 57441,
-   "GOOD": 82575,
-   "INCOMPLETE": 53406,
+   "DEGRADED": 57526,
+   "GOOD": 82684,
+   "INCOMPLETE": 53512,
    "INVALID": 15452,
    "STALE": 1109
   },
   "windows": {
-   "15m": 93750,
-   "5m": 113349,
+   "15m": 93858,
+   "5m": 113541,
    "60m": 2884
   },
   "assets": {
-   "BTC": 52607,
-   "ETH": 52472,
-   "SOL": 52462,
-   "XRP": 52442
+   "BTC": 52682,
+   "ETH": 52547,
+   "SOL": 52537,
+   "XRP": 52517
   },
   "unique_markets": 0,
   "duplicate_ids": 0,
@@ -1705,15 +1705,15 @@
   "truncated_days": 0,
   "incomplete_rebuild_days": 94,
   "feature_availability_share": {
-   "acceleration": 0.6673,
+   "acceleration": 0.6672,
    "book_ts_up": 1.0,
-   "depth_10_up": 0.6978,
-   "depth_1_up": 0.8606,
-   "imbalance_up": 0.7204,
+   "depth_10_up": 0.698,
+   "depth_1_up": 0.8607,
+   "imbalance_up": 0.7203,
    "liquidity": 1.0,
    "market_volume": 0.0,
-   "spread_up": 0.7204,
-   "volatility": 0.7423
+   "spread_up": 0.7203,
+   "volatility": 0.7422
   }
  },
  "verdict": "OK",
@@ -1733,7 +1733,7 @@
   {
    "day": "2026-12-06",
    "status": "RAW_NOT_LOCAL",
-   "stored_snapshots": 452,
+   "stored_snapshots": 752,
    "note": "raw в артефакте; сохранённый агрегат — источник истины"
   }
  ]
