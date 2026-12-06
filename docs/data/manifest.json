@@ -1,6 +1,6 @@
 {
  "publish_version": "1",
- "built_at": "2026-12-06T13:42:51Z",
+ "built_at": "2026-12-06T15:56:51Z",
  "mode": "SHADOW",
  "live": false,
  "venues": [
@@ -9,7 +9,7 @@
  "sources": {
   "dna": {
    "status": "OK",
-   "count": 752,
+   "count": 800,
    "note": "",
    "stale": false
   },
