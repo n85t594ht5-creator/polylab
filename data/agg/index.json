@@ -702,9 +702,9 @@
   },
   {
    "day": "2026-12-06",
-   "snapshots": 452,
-   "valid": 452,
-   "moves": 24,
+   "snapshots": 752,
+   "valid": 752,
+   "moves": 40,
    "raw_present": true
   }
  ],
