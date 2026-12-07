@@ -1,46 +1,45 @@
 {
- "snapshots": 864,
+ "snapshots": 372,
  "duplicates": 0,
- "markets": 36,
+ "markets": 26,
  "assets": 4,
  "by_window": {
-  "5m": 240,
-  "15m": 264,
-  "60m": 360
+  "5m": 192,
+  "15m": 180
  },
  "quality": {
-  "DEGRADED": 160,
-  "INCOMPLETE": 142,
-  "GOOD": 562
+  "INCOMPLETE": 129,
+  "DEGRADED": 98,
+  "GOOD": 145
  },
- "latency_events": 864,
- "moves": 36,
+ "latency_events": 372,
+ "moves": 26,
  "ref_missing": 0,
  "latency_quality": {
-  "LOW": 864
+  "LOW": 372
  },
  "stale": 0,
- "incomplete": 142,
+ "incomplete": 129,
  "parity": {
-  "checked": 864,
+  "checked": 372,
   "up_mismatch": 0,
   "dn_mismatch": 0,
   "up_missing_live": 0,
   "up_missing_row": 0,
   "dn_missing_live": 0,
   "dn_missing_row": 0,
-  "signal_snapshots": 2,
+  "signal_snapshots": 0,
   "signal_row_incomplete": 0
  },
  "api": {
-  "requests": 2294,
+  "requests": 1248,
   "failures": 0,
   "retries": 0,
-  "latency_median_ms": 127.7,
-  "latency_max_ms": 641.4
+  "latency_median_ms": 125.7,
+  "latency_max_ms": 324.8
  },
  "shadow": {
-  "snapshots": 156757,
+  "snapshots": 157129,
   "signals": 296,
   "accepted": 75,
   "reduced": 0,
@@ -60,33 +59,33 @@
  "storage": {
   "raw/dna": {
    "files": 1,
-   "bytes": 121268
+   "bytes": 181641
   },
   "raw/latency": {
    "files": 1,
-   "bytes": 164910
+   "bytes": 235730
   },
   "moves": {
-   "files": 90,
-   "bytes": 1256534
+   "files": 89,
+   "bytes": 1228800
   },
   "agg": {
-   "files": 102,
-   "bytes": 501925
+   "files": 103,
+   "bytes": 506693
   },
   "state": {
    "files": 3,
-   "bytes": 22264
+   "bytes": 7520
   },
-  "total_bytes": 2066901,
-  "git_tracked_bytes": 1780723,
-  "artifact_bytes": 286178
+  "total_bytes": 2160384,
+  "git_tracked_bytes": 1743013,
+  "artifact_bytes": 417371
  },
- "ids_pruned": 8,
- "ids_kept": 1148,
+ "ids_pruned": 1148,
+ "ids_kept": 372,
  "duplicates_store": 0,
- "restored_ids": 292,
+ "restored_ids": 1148,
  "run_sec": 1500,
  "sample_sec": 15,
- "finished_at": "2026-12-07T03:47:35.933315+00:00"
+ "finished_at": "2026-12-07T15:29:54.501614+00:00"
 }
