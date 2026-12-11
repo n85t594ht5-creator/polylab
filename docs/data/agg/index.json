@@ -734,6 +734,13 @@
    "valid": 892,
    "moves": 22,
    "raw_present": true
+  },
+  {
+   "day": "2026-12-11",
+   "snapshots": 424,
+   "valid": 424,
+   "moves": 28,
+   "raw_present": true
   }
  ],
  "agg_version": "1"
