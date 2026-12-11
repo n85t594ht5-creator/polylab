@@ -4,7 +4,7 @@
   {
    "area": "Целостность длинной серии",
    "status": "CONFIRMED",
-   "detail": "105 дней, 214179 снимков, валидных 198727 (93%), дублей id 0",
+   "detail": "106 дней, 214603 снимков, валидных 199151 (93%), дублей id 0",
    "note": "",
    "source": "REAL"
   },
@@ -46,7 +46,7 @@
   {
    "area": "60-минутные окна",
    "status": "OBSERVED",
-   "detail": "наблюдений 201, окна за всё время: {'5m': 9337, '15m': 2898, '240m': 79, '60m': 55}",
+   "detail": "наблюдений 201, окна за всё время: {'5m': 9357, '15m': 2903, '240m': 79, '60m': 60}",
    "note": "60-минутные окна наблюдались",
    "source": "REAL"
   },
@@ -60,7 +60,7 @@
   {
    "area": "Покрытие и полнота",
    "status": "SUPPORTED",
-   "detail": "GOOD 84644 · DEGRADED 58452 · INCOMPLETE 54522 · INVALID 15452; активов 4, окон 3, рынков 0",
+   "detail": "GOOD 84803 · DEGRADED 58591 · INCOMPLETE 54648 · INVALID 15452; активов 4, окон 3, рынков 0",
    "note": "INVALID = не получена опорная цена; нулями не заменяется",
    "source": "REAL"
   },
@@ -73,41 +73,41 @@
   }
  ],
  "coverage": {
-  "total_snapshots": 214179,
-  "valid": 198727,
-  "GOOD": 84644,
-  "DEGRADED": 58452,
-  "INCOMPLETE": 54522,
+  "total_snapshots": 214603,
+  "valid": 199151,
+  "GOOD": 84803,
+  "DEGRADED": 58591,
+  "INCOMPLETE": 54648,
   "INVALID": 15452,
   "by_asset": {
-   "BTC": 53646,
-   "ETH": 53511,
-   "SOL": 53521,
-   "XRP": 53501
+   "BTC": 53752,
+   "ETH": 53617,
+   "SOL": 53627,
+   "XRP": 53607
   },
   "by_window": {
-   "15m": 95198,
-   "5m": 115045,
+   "15m": 95382,
+   "5m": 115285,
    "60m": 3936
   },
   "unique_markets": 0,
   "feature_availability_share": {
-   "acceleration": 0.6683,
+   "acceleration": 0.6682,
    "book_ts_up": 1.0,
-   "depth_10_up": 0.6984,
-   "depth_1_up": 0.8604,
+   "depth_10_up": 0.6987,
+   "depth_1_up": 0.8605,
    "imbalance_up": 0.7206,
    "liquidity": 1.0,
    "market_volume": 0.0,
    "spread_up": 0.7206,
    "volatility": 0.743
   },
-  "raw_present_days": 102,
+  "raw_present_days": 103,
   "truncated_days": 0,
-  "incomplete_rebuild_days": 98,
+  "incomplete_rebuild_days": 99,
   "duplicate_ids": 0,
   "missing_reference_prices": 15452,
   "missing_volume": "UNAVAILABLE (источник не отдаёт)"
  },
- "built_at": "2026-12-10T09:31:34Z"
+ "built_at": "2026-12-11T05:50:08Z"
 }

@@ -1,8 +1,8 @@
 {
  "validator_version": "1",
  "source": "REAL",
- "checked_at": "2026-12-10T09:31:33Z",
- "days": 105,
+ "checked_at": "2026-12-11T05:50:07Z",
+ "days": 106,
  "issues": [],
  "per_day": {
   "2026-08-28": {
@@ -1731,44 +1731,59 @@
    },
    "raw_present": true,
    "raw_truncated": false,
-   "raw_incomplete_on_rebuild": false,
+   "raw_incomplete_on_rebuild": true,
    "cut_gaps": {
     "entry_bucket": 32
+   }
+  },
+  "2026-12-11": {
+   "snapshots": 424,
+   "valid": 424,
+   "quality": {
+    "DEGRADED": 139,
+    "GOOD": 159,
+    "INCOMPLETE": 126
+   },
+   "raw_present": true,
+   "raw_truncated": false,
+   "raw_incomplete_on_rebuild": false,
+   "cut_gaps": {
+    "entry_bucket": 26
    }
   }
  },
  "totals": {
-  "snapshots": 214179,
-  "valid": 198727,
-  "valid_share": 0.9279,
+  "snapshots": 214603,
+  "valid": 199151,
+  "valid_share": 0.928,
   "quality": {
-   "DEGRADED": 58452,
-   "GOOD": 84644,
-   "INCOMPLETE": 54522,
+   "DEGRADED": 58591,
+   "GOOD": 84803,
+   "INCOMPLETE": 54648,
    "INVALID": 15452,
    "STALE": 1109
   },
   "windows": {
-   "15m": 95198,
-   "5m": 115045,
+   "15m": 95382,
+   "5m": 115285,
    "60m": 3936
   },
   "assets": {
-   "BTC": 53646,
-   "ETH": 53511,
-   "SOL": 53521,
-   "XRP": 53501
+   "BTC": 53752,
+   "ETH": 53617,
+   "SOL": 53627,
+   "XRP": 53607
   },
   "unique_markets": 0,
   "duplicate_ids": 0,
-  "raw_present_days": 102,
+  "raw_present_days": 103,
   "truncated_days": 0,
-  "incomplete_rebuild_days": 98,
+  "incomplete_rebuild_days": 99,
   "feature_availability_share": {
-   "acceleration": 0.6683,
+   "acceleration": 0.6682,
    "book_ts_up": 1.0,
-   "depth_10_up": 0.6984,
-   "depth_1_up": 0.8604,
+   "depth_10_up": 0.6987,
+   "depth_1_up": 0.8605,
    "imbalance_up": 0.7206,
    "liquidity": 1.0,
    "market_volume": 0.0,
@@ -1779,12 +1794,6 @@
  "verdict": "OK",
  "rebuild": [
   {
-   "day": "2026-12-08",
-   "status": "RAW_NOT_LOCAL",
-   "stored_snapshots": 416,
-   "note": "raw в артефакте; сохранённый агрегат — источник истины"
-  },
-  {
    "day": "2026-12-09",
    "status": "RAW_NOT_LOCAL",
    "stored_snapshots": 1060,
@@ -1794,6 +1803,12 @@
    "day": "2026-12-10",
    "status": "RAW_NOT_LOCAL",
    "stored_snapshots": 892,
+   "note": "raw в артефакте; сохранённый агрегат — источник истины"
+  },
+  {
+   "day": "2026-12-11",
+   "status": "RAW_NOT_LOCAL",
+   "stored_snapshots": 424,
    "note": "raw в артефакте; сохранённый агрегат — источник истины"
   }
  ]
