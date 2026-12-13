@@ -1,0 +1,285 @@
+{
+ "agg_version": "1",
+ "built_at": "2026-12-13T02:22:40Z",
+ "cuts": {
+  "asset": {
+   "BTC": {
+    "n": 92,
+    "quality": {
+     "DEGRADED": 32,
+     "GOOD": 45,
+     "INCOMPLETE": 15
+    },
+    "valid": 92
+   },
+   "ETH": {
+    "n": 92,
+    "quality": {
+     "DEGRADED": 32,
+     "GOOD": 42,
+     "INCOMPLETE": 18
+    },
+    "valid": 92
+   },
+   "SOL": {
+    "n": 92,
+    "quality": {
+     "DEGRADED": 35,
+     "GOOD": 41,
+     "INCOMPLETE": 16
+    },
+    "valid": 92
+   },
+   "XRP": {
+    "n": 92,
+    "quality": {
+     "DEGRADED": 33,
+     "GOOD": 31,
+     "INCOMPLETE": 28
+    },
+    "valid": 92
+   }
+  },
+  "elapsed_bucket": {
+   "50–60%": {
+    "n": 56,
+    "quality": {
+     "DEGRADED": 32,
+     "GOOD": 24
+    },
+    "valid": 56
+   },
+   "60–75%": {
+    "n": 84,
+    "quality": {
+     "DEGRADED": 20,
+     "GOOD": 61,
+     "INCOMPLETE": 3
+    },
+    "valid": 84
+   },
+   "75–85%": {
+    "n": 56,
+    "quality": {
+     "DEGRADED": 1,
+     "GOOD": 41,
+     "INCOMPLETE": 14
+    },
+    "valid": 56
+   },
+   "85–95%": {
+    "n": 56,
+    "quality": {
+     "GOOD": 23,
+     "INCOMPLETE": 33
+    },
+    "valid": 56
+   },
+   "95%+": {
+    "n": 28,
+    "quality": {
+     "GOOD": 3,
+     "INCOMPLETE": 25
+    },
+    "valid": 28
+   },
+   "<50%": {
+    "n": 88,
+    "quality": {
+     "DEGRADED": 79,
+     "GOOD": 7,
+     "INCOMPLETE": 2
+    },
+    "valid": 88
+   }
+  },
+  "entry_bucket": {
+   "0.50–0.55": {
+    "n": 11,
+    "quality": {
+     "DEGRADED": 6,
+     "GOOD": 5
+    },
+    "valid": 11
+   },
+   "0.55–0.60": {
+    "n": 8,
+    "quality": {
+     "DEGRADED": 2,
+     "GOOD": 6
+    },
+    "valid": 8
+   },
+   "0.60–0.62": {
+    "n": 4,
+    "quality": {
+     "DEGRADED": 2,
+     "GOOD": 2
+    },
+    "valid": 4
+   },
+   "<0.50": {
+    "n": 201,
+    "quality": {
+     "DEGRADED": 72,
+     "GOOD": 101,
+     "INCOMPLETE": 28
+    },
+    "valid": 201
+   },
+   ">0.62": {
+    "n": 95,
+    "quality": {
+     "DEGRADED": 50,
+     "GOOD": 45
+    },
+    "valid": 95
+   }
+  },
+  "move_bucket": {
+   "0.00–0.05%": {
+    "n": 181,
+    "quality": {
+     "DEGRADED": 84,
+     "GOOD": 69,
+     "INCOMPLETE": 28
+    },
+    "valid": 181
+   },
+   "0.05–0.10%": {
+    "n": 130,
+    "quality": {
+     "DEGRADED": 33,
+     "GOOD": 60,
+     "INCOMPLETE": 37
+    },
+    "valid": 130
+   },
+   "0.10–0.12%": {
+    "n": 20,
+    "quality": {
+     "DEGRADED": 5,
+     "GOOD": 11,
+     "INCOMPLETE": 4
+    },
+    "valid": 20
+   },
+   "0.12–0.15%": {
+    "n": 24,
+    "quality": {
+     "DEGRADED": 7,
+     "GOOD": 9,
+     "INCOMPLETE": 8
+    },
+    "valid": 24
+   },
+   "0.15–0.20%": {
+    "n": 13,
+    "quality": {
+     "DEGRADED": 3,
+     "GOOD": 10
+    },
+    "valid": 13
+   }
+  },
+  "quality": {
+   "DEGRADED": {
+    "n": 132,
+    "quality": {
+     "DEGRADED": 132
+    },
+    "valid": 132
+   },
+   "GOOD": {
+    "n": 159,
+    "quality": {
+     "GOOD": 159
+    },
+    "valid": 159
+   },
+   "INCOMPLETE": {
+    "n": 77,
+    "quality": {
+     "INCOMPLETE": 77
+    },
+    "valid": 77
+   }
+  },
+  "window": {
+   "15m": {
+    "n": 168,
+    "quality": {
+     "DEGRADED": 42,
+     "GOOD": 115,
+     "INCOMPLETE": 11
+    },
+    "valid": 168
+   },
+   "5m": {
+    "n": 200,
+    "quality": {
+     "DEGRADED": 90,
+     "GOOD": 44,
+     "INCOMPLETE": 66
+    },
+    "valid": 200
+   }
+  }
+ },
+ "day": "2026-12-13",
+ "feature_availability": {
+  "acceleration": 230,
+  "book_ts_up": 368,
+  "depth_10_up": 273,
+  "depth_1_up": 319,
+  "imbalance_up": 292,
+  "liquidity": 368,
+  "market_volume": 0,
+  "spread_up": 292,
+  "volatility": 264
+ },
+ "latency": {
+  "n": 368,
+  "quality": {
+   "LOW": 367,
+   "MEDIUM": 1
+  }
+ },
+ "missing_fields": {
+  "acceleration": 138,
+  "depth_1_up": 49,
+  "down_ask": 28,
+  "imbalance_up": 76,
+  "spread_up": 76,
+  "up_ask": 49,
+  "volatility": 104
+ },
+ "moves": {
+  "avg_time_to_reversal_sec": 45.0,
+  "by_window": {
+   "15m": {
+    "continued": 3,
+    "n": 4,
+    "reversed": 1
+   },
+   "5m": {
+    "continued": 10,
+    "n": 11,
+    "reversed": 1
+   }
+  },
+  "continued": 13,
+  "n": 15,
+  "reversed": 2,
+  "with_outcome": 15
+ },
+ "quality": {
+  "DEGRADED": 132,
+  "GOOD": 159,
+  "INCOMPLETE": 77
+ },
+ "raw_present": true,
+ "raw_truncated": false,
+ "snapshots": 368,
+ "valid": 368
+}
