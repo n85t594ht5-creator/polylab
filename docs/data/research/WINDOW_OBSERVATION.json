@@ -1,14 +1,6 @@
 {
  "observations": [
   {
-   "at": "2026-10-07T20:35:49Z",
-   "markets": 25,
-   "windows": {
-    "5m": 20,
-    "15m": 5
-   }
-  },
-  {
    "at": "2026-10-08T00:58:32Z",
    "markets": 34,
    "windows": {
@@ -1516,6 +1508,11 @@
     "15m": 5,
     "5m": 15
    }
+  },
+  {
+   "at": "2026-12-13T05:56:32Z",
+   "markets": 0,
+   "windows": {}
   }
  ],
  "windows_ever_seen": {
@@ -1531,194 +1528,15 @@
   "SOL",
   "XRP"
  ],
- "last_seen_examples": {
-  "15m": "doge-updown-15m-1797085800",
-  "5m": "sol-updown-5m-1797087000"
- },
- "last_detail": [
-  {
-   "asset": "SOL",
-   "window": "15m",
-   "market_id": "7744423",
-   "slug": "sol-updown-15m-1797085800",
-   "start": "2026-12-12T14:30:00+00:00",
-   "end": "2026-12-12T14:45:00+00:00"
-  },
-  {
-   "asset": "BTC",
-   "window": "15m",
-   "market_id": "7744424",
-   "slug": "btc-updown-15m-1797085800",
-   "start": "2026-12-12T14:30:00+00:00",
-   "end": "2026-12-12T14:45:00+00:00"
-  },
-  {
-   "asset": "ETH",
-   "window": "15m",
-   "market_id": "7744426",
-   "slug": "eth-updown-15m-1797085800",
-   "start": "2026-12-12T14:30:00+00:00",
-   "end": "2026-12-12T14:45:00+00:00"
-  },
-  {
-   "asset": "XRP",
-   "window": "15m",
-   "market_id": "7744432",
-   "slug": "xrp-updown-15m-1797085800",
-   "start": "2026-12-12T14:30:00+00:00",
-   "end": "2026-12-12T14:45:00+00:00"
-  },
-  {
-   "asset": "DOGE",
-   "window": "15m",
-   "market_id": "7744435",
-   "slug": "doge-updown-15m-1797085800",
-   "start": "2026-12-12T14:30:00+00:00",
-   "end": "2026-12-12T14:45:00+00:00"
-  },
-  {
-   "asset": "BTC",
-   "window": "5m",
-   "market_id": "7744533",
-   "slug": "btc-updown-5m-1797086400",
-   "start": "2026-12-12T14:40:00+00:00",
-   "end": "2026-12-12T14:45:00+00:00"
-  },
-  {
-   "asset": "DOGE",
-   "window": "5m",
-   "market_id": "7744534",
-   "slug": "doge-updown-5m-1797086400",
-   "start": "2026-12-12T14:40:00+00:00",
-   "end": "2026-12-12T14:45:00+00:00"
-  },
-  {
-   "asset": "SOL",
-   "window": "5m",
-   "market_id": "7744535",
-   "slug": "sol-updown-5m-1797086400",
-   "start": "2026-12-12T14:40:00+00:00",
-   "end": "2026-12-12T14:45:00+00:00"
-  },
-  {
-   "asset": "ETH",
-   "window": "5m",
-   "market_id": "7744537",
-   "slug": "eth-updown-5m-1797086400",
-   "start": "2026-12-12T14:40:00+00:00",
-   "end": "2026-12-12T14:45:00+00:00"
-  },
-  {
-   "asset": "XRP",
-   "window": "5m",
-   "market_id": "7744538",
-   "slug": "xrp-updown-5m-1797086400",
-   "start": "2026-12-12T14:40:00+00:00",
-   "end": "2026-12-12T14:45:00+00:00"
-  },
-  {
-   "asset": "SOL",
-   "window": "5m",
-   "market_id": "7744581",
-   "slug": "sol-updown-5m-1797086700",
-   "start": "2026-12-12T14:45:00+00:00",
-   "end": "2026-12-12T14:50:00+00:00"
-  },
-  {
-   "asset": "DOGE",
-   "window": "5m",
-   "market_id": "7744582",
-   "slug": "doge-updown-5m-1797086700",
-   "start": "2026-12-12T14:45:00+00:00",
-   "end": "2026-12-12T14:50:00+00:00"
-  },
-  {
-   "asset": "BTC",
-   "window": "5m",
-   "market_id": "7744583",
-   "slug": "btc-updown-5m-1797086700",
-   "start": "2026-12-12T14:45:00+00:00",
-   "end": "2026-12-12T14:50:00+00:00"
-  },
-  {
-   "asset": "XRP",
-   "window": "5m",
-   "market_id": "7744584",
-   "slug": "xrp-updown-5m-1797086700",
-   "start": "2026-12-12T14:45:00+00:00",
-   "end": "2026-12-12T14:50:00+00:00"
-  },
-  {
-   "asset": "ETH",
-   "window": "5m",
-   "market_id": "7744591",
-   "slug": "eth-updown-5m-1797086700",
-   "start": "2026-12-12T14:45:00+00:00",
-   "end": "2026-12-12T14:50:00+00:00"
-  },
-  {
-   "asset": "DOGE",
-   "window": "5m",
-   "market_id": "7744593",
-   "slug": "doge-updown-5m-1797087000",
-   "start": "2026-12-12T14:50:00+00:00",
-   "end": "2026-12-12T14:55:00+00:00"
-  },
-  {
-   "asset": "XRP",
-   "window": "5m",
-   "market_id": "7744595",
-   "slug": "xrp-updown-5m-1797087000",
-   "start": "2026-12-12T14:50:00+00:00",
-   "end": "2026-12-12T14:55:00+00:00"
-  },
-  {
-   "asset": "BTC",
-   "window": "5m",
-   "market_id": "7744597",
-   "slug": "btc-updown-5m-1797087000",
-   "start": "2026-12-12T14:50:00+00:00",
-   "end": "2026-12-12T14:55:00+00:00"
-  },
-  {
-   "asset": "ETH",
-   "window": "5m",
-   "market_id": "7744598",
-   "slug": "eth-updown-5m-1797087000",
-   "start": "2026-12-12T14:50:00+00:00",
-   "end": "2026-12-12T14:55:00+00:00"
-  },
-  {
-   "asset": "SOL",
-   "window": "5m",
-   "market_id": "7744599",
-   "slug": "sol-updown-5m-1797087000",
-   "start": "2026-12-12T14:50:00+00:00",
-   "end": "2026-12-12T14:55:00+00:00"
-  }
- ],
+ "last_seen_examples": {},
+ "last_detail": [],
  "observation_window": {
-  "first": "2026-10-07T20:35:49Z",
-  "last": "2026-12-12T14:44:36Z",
+  "first": "2026-10-08T00:58:32Z",
+  "last": "2026-12-13T05:56:32Z",
   "count": 201
  },
- "observation_span_hours": 1578.15,
- "assets_by_window": {
-  "15m": [
-   "BTC",
-   "DOGE",
-   "ETH",
-   "SOL",
-   "XRP"
-  ],
-  "5m": [
-   "BTC",
-   "DOGE",
-   "ETH",
-   "SOL",
-   "XRP"
-  ]
- },
+ "observation_span_hours": 1588.97,
+ "assets_by_window": {},
  "total_observations": 201,
  "status_60m": "OBSERVED",
  "note_60m": "60-минутные окна наблюдались"
