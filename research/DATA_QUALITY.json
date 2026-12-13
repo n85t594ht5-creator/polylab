@@ -4,7 +4,7 @@
   {
    "area": "Целостность длинной серии",
    "status": "CONFIRMED",
-   "detail": "108 дней, 216255 снимков, валидных 200803 (93%), дублей id 0",
+   "detail": "108 дней, 216399 снимков, валидных 200947 (93%), дублей id 0",
    "note": "",
    "source": "REAL"
   },
@@ -60,7 +60,7 @@
   {
    "area": "Покрытие и полнота",
    "status": "SUPPORTED",
-   "detail": "GOOD 85694 · DEGRADED 59056 · INCOMPLETE 54944 · INVALID 15452; активов 4, окон 3, рынков 0",
+   "detail": "GOOD 85720 · DEGRADED 59131 · INCOMPLETE 54987 · INVALID 15452; активов 4, окон 3, рынков 0",
    "note": "INVALID = не получена опорная цена; нулями не заменяется",
    "source": "REAL"
   },
@@ -73,34 +73,34 @@
   }
  ],
  "coverage": {
-  "total_snapshots": 216255,
-  "valid": 200803,
-  "GOOD": 85694,
-  "DEGRADED": 59056,
-  "INCOMPLETE": 54944,
+  "total_snapshots": 216399,
+  "valid": 200947,
+  "GOOD": 85720,
+  "DEGRADED": 59131,
+  "INCOMPLETE": 54987,
   "INVALID": 15452,
   "by_asset": {
-   "BTC": 54157,
-   "ETH": 54022,
-   "SOL": 54048,
-   "XRP": 54028
+   "BTC": 54193,
+   "ETH": 54058,
+   "SOL": 54084,
+   "XRP": 54064
   },
   "by_window": {
    "15m": 95954,
-   "5m": 115965,
+   "5m": 116109,
    "60m": 4336
   },
   "unique_markets": 0,
   "feature_availability_share": {
-   "acceleration": 0.6684,
+   "acceleration": 0.6683,
    "book_ts_up": 1.0,
-   "depth_10_up": 0.6999,
-   "depth_1_up": 0.8611,
+   "depth_10_up": 0.7,
+   "depth_1_up": 0.8612,
    "imbalance_up": 0.7214,
    "liquidity": 1.0,
    "market_volume": 0.0,
    "spread_up": 0.7214,
-   "volatility": 0.7433
+   "volatility": 0.7432
   },
   "raw_present_days": 105,
   "truncated_days": 0,
@@ -109,5 +109,5 @@
   "missing_reference_prices": 15452,
   "missing_volume": "UNAVAILABLE (источник не отдаёт)"
  },
- "built_at": "2026-12-13T05:56:32Z"
+ "built_at": "2026-12-13T21:27:09Z"
 }
