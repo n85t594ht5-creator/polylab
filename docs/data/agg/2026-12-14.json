@@ -1,0 +1,227 @@
+{
+ "agg_version": "1",
+ "built_at": "2026-12-14T06:46:58Z",
+ "cuts": {
+  "asset": {
+   "BTC": {
+    "n": 220,
+    "quality": {
+     "STALE": 220
+    },
+    "valid": 220
+   },
+   "ETH": {
+    "n": 220,
+    "quality": {
+     "STALE": 220
+    },
+    "valid": 220
+   },
+   "SOL": {
+    "n": 220,
+    "quality": {
+     "STALE": 220
+    },
+    "valid": 220
+   },
+   "XRP": {
+    "n": 220,
+    "quality": {
+     "STALE": 220
+    },
+    "valid": 220
+   }
+  },
+  "elapsed_bucket": {
+   "50–60%": {
+    "n": 184,
+    "quality": {
+     "STALE": 184
+    },
+    "valid": 184
+   },
+   "60–75%": {
+    "n": 276,
+    "quality": {
+     "STALE": 276
+    },
+    "valid": 276
+   },
+   "75–85%": {
+    "n": 116,
+    "quality": {
+     "STALE": 116
+    },
+    "valid": 116
+   },
+   "85–95%": {
+    "n": 88,
+    "quality": {
+     "STALE": 88
+    },
+    "valid": 88
+   },
+   "95%+": {
+    "n": 44,
+    "quality": {
+     "STALE": 44
+    },
+    "valid": 44
+   },
+   "<50%": {
+    "n": 172,
+    "quality": {
+     "STALE": 172
+    },
+    "valid": 172
+   }
+  },
+  "entry_bucket": {
+   "0.50–0.55": {
+    "n": 483,
+    "quality": {
+     "STALE": 483
+    },
+    "valid": 483
+   },
+   "<0.50": {
+    "n": 33,
+    "quality": {
+     "STALE": 33
+    },
+    "valid": 33
+   },
+   ">0.62": {
+    "n": 364,
+    "quality": {
+     "STALE": 364
+    },
+    "valid": 364
+   }
+  },
+  "move_bucket": {
+   "0.00–0.05%": {
+    "n": 327,
+    "quality": {
+     "STALE": 327
+    },
+    "valid": 327
+   },
+   "0.05–0.10%": {
+    "n": 208,
+    "quality": {
+     "STALE": 208
+    },
+    "valid": 208
+   },
+   "0.10–0.12%": {
+    "n": 63,
+    "quality": {
+     "STALE": 63
+    },
+    "valid": 63
+   },
+   "0.12–0.15%": {
+    "n": 49,
+    "quality": {
+     "STALE": 49
+    },
+    "valid": 49
+   },
+   "0.15–0.20%": {
+    "n": 81,
+    "quality": {
+     "STALE": 81
+    },
+    "valid": 81
+   },
+   "0.20%+": {
+    "n": 152,
+    "quality": {
+     "STALE": 152
+    },
+    "valid": 152
+   }
+  },
+  "quality": {
+   "STALE": {
+    "n": 880,
+    "quality": {
+     "STALE": 880
+    },
+    "valid": 880
+   }
+  },
+  "window": {
+   "15m": {
+    "n": 276,
+    "quality": {
+     "STALE": 276
+    },
+    "valid": 276
+   },
+   "5m": {
+    "n": 240,
+    "quality": {
+     "STALE": 240
+    },
+    "valid": 240
+   },
+   "60m": {
+    "n": 364,
+    "quality": {
+     "STALE": 364
+    },
+    "valid": 364
+   }
+  }
+ },
+ "day": "2026-12-14",
+ "feature_availability": {
+  "acceleration": 715,
+  "book_ts_up": 880,
+  "depth_10_up": 698,
+  "depth_1_up": 880,
+  "imbalance_up": 880,
+  "liquidity": 880,
+  "market_volume": 0,
+  "spread_up": 880,
+  "volatility": 752
+ },
+ "latency": {
+  "n": 880,
+  "quality": {
+   "HIGH": 880
+  }
+ },
+ "missing_fields": {
+  "acceleration": 165,
+  "volatility": 128
+ },
+ "moves": {
+  "avg_time_to_reversal_sec": 115.9,
+  "by_window": {
+   "15m": {
+    "continued": 7,
+    "n": 8,
+    "reversed": 1
+   },
+   "5m": {
+    "continued": 16,
+    "n": 19,
+    "reversed": 3
+   }
+  },
+  "continued": 23,
+  "n": 27,
+  "reversed": 4,
+  "with_outcome": 27
+ },
+ "quality": {
+  "STALE": 880
+ },
+ "raw_present": true,
+ "raw_truncated": false,
+ "snapshots": 880,
+ "valid": 880
+}
