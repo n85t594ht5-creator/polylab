@@ -4,7 +4,7 @@
   {
    "area": "Целостность длинной серии",
    "status": "CONFIRMED",
-   "detail": "109 дней, 217279 снимков, валидных 201827 (93%), дублей id 0",
+   "detail": "110 дней, 217755 снимков, валидных 202303 (93%), дублей id 0",
    "note": "",
    "source": "REAL"
   },
@@ -60,7 +60,7 @@
   {
    "area": "Покрытие и полнота",
    "status": "SUPPORTED",
-   "detail": "GOOD 85720 · DEGRADED 59131 · INCOMPLETE 54987 · INVALID 15452; активов 4, окон 3, рынков 0",
+   "detail": "GOOD 85871 · DEGRADED 59311 · INCOMPLETE 55132 · INVALID 15452; активов 4, окон 3, рынков 0",
    "note": "INVALID = не получена опорная цена; нулями не заменяется",
    "source": "REAL"
   },
@@ -73,41 +73,41 @@
   }
  ],
  "coverage": {
-  "total_snapshots": 217279,
-  "valid": 201827,
-  "GOOD": 85720,
-  "DEGRADED": 59131,
-  "INCOMPLETE": 54987,
+  "total_snapshots": 217755,
+  "valid": 202303,
+  "GOOD": 85871,
+  "DEGRADED": 59311,
+  "INCOMPLETE": 55132,
   "INVALID": 15452,
   "by_asset": {
-   "BTC": 54413,
-   "ETH": 54278,
-   "SOL": 54304,
-   "XRP": 54284
+   "BTC": 54533,
+   "ETH": 54398,
+   "SOL": 54424,
+   "XRP": 54400
   },
   "by_window": {
-   "15m": 96230,
-   "5m": 116349,
-   "60m": 4700
+   "15m": 96438,
+   "5m": 116585,
+   "60m": 4732
   },
   "unique_markets": 0,
   "feature_availability_share": {
-   "acceleration": 0.6688,
+   "acceleration": 0.6686,
    "book_ts_up": 1.0,
-   "depth_10_up": 0.7004,
+   "depth_10_up": 0.7005,
    "depth_1_up": 0.8617,
-   "imbalance_up": 0.7225,
+   "imbalance_up": 0.7224,
    "liquidity": 1.0,
    "market_volume": 0.0,
-   "spread_up": 0.7225,
-   "volatility": 0.7436
+   "spread_up": 0.7224,
+   "volatility": 0.7434
   },
-  "raw_present_days": 106,
+  "raw_present_days": 107,
   "truncated_days": 0,
-  "incomplete_rebuild_days": 102,
+  "incomplete_rebuild_days": 103,
   "duplicate_ids": 0,
   "missing_reference_prices": 15452,
   "missing_volume": "UNAVAILABLE (источник не отдаёт)"
  },
- "built_at": "2026-12-14T13:57:46Z"
+ "built_at": "2026-12-15T11:59:31Z"
 }
