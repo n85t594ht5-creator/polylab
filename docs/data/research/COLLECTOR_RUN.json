@@ -1,28 +1,28 @@
 {
- "snapshots": 476,
+ "snapshots": 492,
  "duplicates": 0,
- "markets": 40,
+ "markets": 32,
  "assets": 4,
  "by_window": {
-  "60m": 32,
-  "15m": 208,
-  "5m": 236
+  "5m": 240,
+  "15m": 252
  },
  "quality": {
-  "INCOMPLETE": 145,
-  "DEGRADED": 180,
-  "GOOD": 151
+  "DEGRADED": 156,
+  "GOOD": 232,
+  "INCOMPLETE": 104
  },
- "latency_events": 476,
- "moves": 39,
+ "latency_events": 492,
+ "moves": 32,
  "ref_missing": 0,
  "latency_quality": {
-  "LOW": 476
+  "HIGH": 1,
+  "LOW": 491
  },
  "stale": 0,
- "incomplete": 145,
+ "incomplete": 104,
  "parity": {
-  "checked": 476,
+  "checked": 492,
   "up_mismatch": 0,
   "dn_mismatch": 0,
   "up_missing_live": 0,
@@ -33,26 +33,26 @@
   "signal_row_incomplete": 0
  },
  "api": {
-  "requests": 1525,
+  "requests": 1541,
   "failures": 0,
   "retries": 0,
-  "latency_median_ms": 131.1,
-  "latency_max_ms": 359.7
+  "latency_median_ms": 99.9,
+  "latency_max_ms": 513.7
  },
  "shadow": {
-  "snapshots": 162349,
-  "signals": 367,
-  "accepted": 81,
+  "snapshots": 162841,
+  "signals": 368,
+  "accepted": 82,
   "reduced": 0,
   "rejected": 286,
   "conflicts": 0,
-  "resolved": 367,
+  "resolved": 368,
   "by_strategy": {
    "momentum_late_window": {
-    "signals": 367,
-    "accepted": 81,
+    "signals": 368,
+    "accepted": 82,
     "rejected": 286,
-    "resolved": 367
+    "resolved": 368
    }
   },
   "errors": {}
@@ -60,33 +60,33 @@
  "storage": {
   "raw/dna": {
    "files": 1,
-   "bytes": 71771
+   "bytes": 145672
   },
   "raw/latency": {
    "files": 1,
-   "bytes": 90823
+   "bytes": 179178
   },
   "moves": {
    "files": 90,
-   "bytes": 1080476
+   "bytes": 1051606
   },
   "agg": {
-   "files": 110,
-   "bytes": 538571
+   "files": 111,
+   "bytes": 543427
   },
   "state": {
    "files": 3,
-   "bytes": 9496
+   "bytes": 9800
   },
-  "total_bytes": 1791137,
-  "git_tracked_bytes": 1628543,
-  "artifact_bytes": 162594
+  "total_bytes": 1929683,
+  "git_tracked_bytes": 1604833,
+  "artifact_bytes": 324850
  },
- "ids_pruned": 880,
- "ids_kept": 476,
+ "ids_pruned": 924,
+ "ids_kept": 492,
  "duplicates_store": 0,
- "restored_ids": 880,
+ "restored_ids": 924,
  "run_sec": 1500,
  "sample_sec": 15,
- "finished_at": "2026-12-15T05:23:10.194169+00:00"
+ "finished_at": "2026-12-16T15:42:55.649577+00:00"
 }
