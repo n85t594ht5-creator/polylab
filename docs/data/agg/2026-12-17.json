@@ -1,240 +1,240 @@
 {
  "agg_version": "1",
- "built_at": "2026-12-17T19:22:58Z",
+ "built_at": "2026-12-17T23:59:03Z",
  "cuts": {
   "asset": {
    "BTC": {
-    "n": 442,
+    "n": 530,
     "quality": {
-     "DEGRADED": 108,
-     "GOOD": 241,
-     "INCOMPLETE": 93
+     "DEGRADED": 133,
+     "GOOD": 265,
+     "INCOMPLETE": 132
     },
-    "valid": 442
+    "valid": 530
    },
    "ETH": {
-    "n": 442,
+    "n": 530,
     "quality": {
-     "DEGRADED": 106,
-     "GOOD": 212,
-     "INCOMPLETE": 124
+     "DEGRADED": 131,
+     "GOOD": 244,
+     "INCOMPLETE": 155
     },
-    "valid": 442
+    "valid": 530
    },
    "SOL": {
-    "n": 442,
+    "n": 530,
     "quality": {
-     "DEGRADED": 113,
-     "GOOD": 218,
-     "INCOMPLETE": 111
+     "DEGRADED": 139,
+     "GOOD": 251,
+     "INCOMPLETE": 140
     },
-    "valid": 442
+    "valid": 530
    },
    "XRP": {
-    "n": 442,
+    "n": 530,
     "quality": {
-     "DEGRADED": 113,
-     "GOOD": 190,
-     "INCOMPLETE": 139
+     "DEGRADED": 140,
+     "GOOD": 222,
+     "INCOMPLETE": 168
     },
-    "valid": 442
+    "valid": 530
    }
   },
   "elapsed_bucket": {
    "50–60%": {
-    "n": 216,
+    "n": 272,
     "quality": {
-     "DEGRADED": 119,
-     "GOOD": 88,
+     "DEGRADED": 151,
+     "GOOD": 112,
      "INCOMPLETE": 9
     },
-    "valid": 216
+    "valid": 272
    },
    "60–75%": {
-    "n": 380,
+    "n": 464,
     "quality": {
-     "DEGRADED": 75,
-     "GOOD": 261,
-     "INCOMPLETE": 44
+     "DEGRADED": 93,
+     "GOOD": 320,
+     "INCOMPLETE": 51
     },
-    "valid": 380
+    "valid": 464
    },
    "75–85%": {
-    "n": 328,
-    "quality": {
-     "DEGRADED": 19,
-     "GOOD": 236,
-     "INCOMPLETE": 73
-    },
-    "valid": 328
-   },
-   "85–95%": {
-    "n": 408,
+    "n": 388,
     "quality": {
      "DEGRADED": 20,
-     "GOOD": 238,
-     "INCOMPLETE": 150
+     "GOOD": 259,
+     "INCOMPLETE": 109
     },
-    "valid": 408
+    "valid": 388
+   },
+   "85–95%": {
+    "n": 472,
+    "quality": {
+     "DEGRADED": 20,
+     "GOOD": 248,
+     "INCOMPLETE": 204
+    },
+    "valid": 472
    },
    "95%+": {
-    "n": 212,
+    "n": 244,
     "quality": {
-     "GOOD": 24,
-     "INCOMPLETE": 188
+     "GOOD": 25,
+     "INCOMPLETE": 219
     },
-    "valid": 212
+    "valid": 244
    },
    "<50%": {
-    "n": 224,
+    "n": 280,
     "quality": {
-     "DEGRADED": 207,
-     "GOOD": 14,
+     "DEGRADED": 259,
+     "GOOD": 18,
      "INCOMPLETE": 3
     },
-    "valid": 224
+    "valid": 280
    }
   },
   "entry_bucket": {
    "0.50–0.55": {
-    "n": 33,
-    "quality": {
-     "DEGRADED": 8,
-     "GOOD": 25
-    },
-    "valid": 33
-   },
-   "0.55–0.60": {
-    "n": 51,
+    "n": 37,
     "quality": {
      "DEGRADED": 11,
-     "GOOD": 40
+     "GOOD": 26
     },
-    "valid": 51
+    "valid": 37
+   },
+   "0.55–0.60": {
+    "n": 57,
+    "quality": {
+     "DEGRADED": 15,
+     "GOOD": 42
+    },
+    "valid": 57
    },
    "0.60–0.62": {
-    "n": 14,
+    "n": 15,
     "quality": {
-     "DEGRADED": 3,
+     "DEGRADED": 4,
      "GOOD": 11
     },
-    "valid": 14
+    "valid": 15
    },
    "<0.50": {
-    "n": 619,
+    "n": 878,
     "quality": {
-     "DEGRADED": 141,
-     "GOOD": 325,
-     "INCOMPLETE": 153
+     "DEGRADED": 215,
+     "GOOD": 412,
+     "INCOMPLETE": 251
     },
-    "valid": 619
+    "valid": 878
    },
    ">0.62": {
-    "n": 737,
+    "n": 789,
     "quality": {
-     "DEGRADED": 277,
-     "GOOD": 460
+     "DEGRADED": 298,
+     "GOOD": 491
     },
-    "valid": 737
+    "valid": 789
    }
   },
   "move_bucket": {
    "0.00–0.05%": {
-    "n": 465,
+    "n": 509,
     "quality": {
-     "DEGRADED": 164,
-     "GOOD": 252,
-     "INCOMPLETE": 49
+     "DEGRADED": 190,
+     "GOOD": 268,
+     "INCOMPLETE": 51
     },
-    "valid": 465
+    "valid": 509
    },
    "0.05–0.10%": {
-    "n": 368,
+    "n": 413,
     "quality": {
-     "DEGRADED": 92,
-     "GOOD": 190,
-     "INCOMPLETE": 86
+     "DEGRADED": 114,
+     "GOOD": 206,
+     "INCOMPLETE": 93
     },
-    "valid": 368
+    "valid": 413
    },
    "0.10–0.12%": {
-    "n": 89,
+    "n": 100,
     "quality": {
-     "DEGRADED": 25,
-     "GOOD": 46,
-     "INCOMPLETE": 18
+     "DEGRADED": 31,
+     "GOOD": 50,
+     "INCOMPLETE": 19
     },
-    "valid": 89
+    "valid": 100
    },
    "0.12–0.15%": {
-    "n": 158,
+    "n": 170,
     "quality": {
-     "DEGRADED": 36,
-     "GOOD": 73,
-     "INCOMPLETE": 49
+     "DEGRADED": 40,
+     "GOOD": 76,
+     "INCOMPLETE": 54
     },
-    "valid": 158
+    "valid": 170
    },
    "0.15–0.20%": {
-    "n": 284,
+    "n": 315,
     "quality": {
-     "DEGRADED": 61,
-     "GOOD": 101,
-     "INCOMPLETE": 122
+     "DEGRADED": 81,
+     "GOOD": 106,
+     "INCOMPLETE": 128
     },
-    "valid": 284
+    "valid": 315
    },
    "0.20%+": {
-    "n": 404,
+    "n": 613,
     "quality": {
-     "DEGRADED": 62,
-     "GOOD": 199,
-     "INCOMPLETE": 143
+     "DEGRADED": 87,
+     "GOOD": 276,
+     "INCOMPLETE": 250
     },
-    "valid": 404
+    "valid": 613
    }
   },
   "quality": {
    "DEGRADED": {
-    "n": 440,
+    "n": 543,
     "quality": {
-     "DEGRADED": 440
+     "DEGRADED": 543
     },
-    "valid": 440
+    "valid": 543
    },
    "GOOD": {
-    "n": 861,
+    "n": 982,
     "quality": {
-     "GOOD": 861
+     "GOOD": 982
     },
-    "valid": 861
+    "valid": 982
    },
    "INCOMPLETE": {
-    "n": 467,
+    "n": 595,
     "quality": {
-     "INCOMPLETE": 467
+     "INCOMPLETE": 595
     },
-    "valid": 467
+    "valid": 595
    }
   },
   "window": {
    "15m": {
-    "n": 652,
+    "n": 796,
     "quality": {
-     "DEGRADED": 125,
-     "GOOD": 422,
-     "INCOMPLETE": 105
+     "DEGRADED": 145,
+     "GOOD": 494,
+     "INCOMPLETE": 157
     },
-    "valid": 652
+    "valid": 796
    },
    "5m": {
-    "n": 684,
+    "n": 892,
     "quality": {
-     "DEGRADED": 275,
-     "GOOD": 133,
-     "INCOMPLETE": 276
+     "DEGRADED": 358,
+     "GOOD": 182,
+     "INCOMPLETE": 352
     },
-    "valid": 684
+    "valid": 892
    },
    "60m": {
     "n": 432,
@@ -249,58 +249,58 @@
  },
  "day": "2026-12-17",
  "feature_availability": {
-  "acceleration": 1296,
-  "book_ts_up": 1768,
-  "depth_10_up": 1052,
-  "depth_1_up": 1454,
-  "imbalance_up": 1301,
-  "liquidity": 1768,
+  "acceleration": 1529,
+  "book_ts_up": 2120,
+  "depth_10_up": 1354,
+  "depth_1_up": 1776,
+  "imbalance_up": 1525,
+  "liquidity": 2120,
   "market_volume": 0,
-  "spread_up": 1301,
-  "volatility": 1404
+  "spread_up": 1525,
+  "volatility": 1660
  },
  "latency": {
-  "n": 1768,
+  "n": 2120,
   "quality": {
-   "LOW": 1767,
+   "LOW": 2119,
    "MEDIUM": 1
   }
  },
  "missing_fields": {
-  "acceleration": 472,
-  "depth_1_up": 314,
-  "down_ask": 153,
-  "imbalance_up": 467,
-  "spread_up": 467,
-  "up_ask": 314,
-  "volatility": 364
+  "acceleration": 591,
+  "depth_1_up": 344,
+  "down_ask": 251,
+  "imbalance_up": 595,
+  "spread_up": 595,
+  "up_ask": 344,
+  "volatility": 460
  },
  "moves": {
-  "avg_time_to_reversal_sec": 135.0,
+  "avg_time_to_reversal_sec": 105.0,
   "by_window": {
    "15m": {
-    "continued": 2,
-    "n": 4,
+    "continued": 6,
+    "n": 8,
     "reversed": 2
    },
    "5m": {
-    "continued": 15,
-    "n": 16,
-    "reversed": 1
+    "continued": 29,
+    "n": 32,
+    "reversed": 3
    }
   },
-  "continued": 17,
-  "n": 20,
-  "reversed": 3,
-  "with_outcome": 20
+  "continued": 35,
+  "n": 40,
+  "reversed": 5,
+  "with_outcome": 40
  },
  "quality": {
-  "DEGRADED": 440,
-  "GOOD": 861,
-  "INCOMPLETE": 467
+  "DEGRADED": 543,
+  "GOOD": 982,
+  "INCOMPLETE": 595
  },
  "raw_present": true,
  "raw_truncated": false,
- "snapshots": 1768,
- "valid": 1768
+ "snapshots": 2120,
+ "valid": 2120
 }
