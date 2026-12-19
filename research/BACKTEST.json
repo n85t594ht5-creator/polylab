@@ -1,15 +1,13 @@
 {
- "built_at": "2026-12-18T13:18:30Z",
+ "built_at": "2026-12-19T12:43:54Z",
  "engine_version": "1",
  "dataset": {
   "source": "REAL",
   "dataset_version": "1",
-  "rows_total": 13956,
-  "rows_usable": 13956,
-  "days": 14,
+  "rows_total": 13236,
+  "rows_usable": 13236,
+  "days": 13,
   "day_list": [
-   "2026-12-05",
-   "2026-12-06",
    "2026-12-07",
    "2026-12-08",
    "2026-12-09",
@@ -21,21 +19,22 @@
    "2026-12-15",
    "2026-12-16",
    "2026-12-17",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-19"
   ],
-  "unique_markets": 838,
+  "unique_markets": 786,
   "by_window": {
-   "5m": 6292,
-   "15m": 5240,
+   "5m": 5888,
+   "15m": 4924,
    "60m": 2424
   },
-  "span_hours": 324.04,
+  "span_hours": 296.94,
   "issues": []
  },
  "split": {
-  "border_market_start": "2026-12-16T02:20:00+00:00",
-  "is_windows": 586,
-  "oos_windows": 252,
+  "border_market_start": "2026-12-17T12:00:00+00:00",
+  "is_windows": 550,
+  "oos_windows": 236,
   "oos_fraction": 0.3,
   "rule": "разделение по времени, граница между окнами; подбор только на in-sample"
  },
@@ -43,47 +42,47 @@
   "mode": "BACKTEST",
   "source": "REAL",
   "engine_version": "1",
-  "windows_seen": 586,
-  "windows_outcome_unknown": 100,
+  "windows_seen": 550,
+  "windows_outcome_unknown": 96,
   "funnel": {
-   "windows": 586,
-   "outcome_unknown": 100,
-   "snapshots": 7413,
+   "windows": 550,
+   "outcome_unknown": 96,
+   "snapshots": 7244,
    "snapshot_errors": 0,
    "no_price": 0,
-   "ask_up_present": 6282,
-   "ask_dn_present": 6230,
-   "late_window": 3386,
-   "no_signal": 7392,
-   "with_signal": 21,
+   "ask_up_present": 6159,
+   "ask_dn_present": 6236,
+   "late_window": 3429,
+   "no_signal": 7224,
+   "with_signal": 20,
    "blocked_by_risk": 0,
-   "entered": 21
+   "entered": 20
   },
   "metrics": {
-   "signals": 21,
-   "closed": 21,
+   "signals": 20,
+   "closed": 20,
    "blocked": 0,
    "status": "INSUFFICIENT_SAMPLE",
-   "winrate": 0.9048,
-   "pnl": 1003.34,
-   "profit_factor": 7.39,
-   "max_drawdown": 105.44,
+   "winrate": 0.9,
+   "pnl": 978.84,
+   "profit_factor": 5.98,
+   "max_drawdown": 196.62,
    "days": 6,
    "best_day": "2026-12-14",
-   "best_day_pnl": 949.26,
-   "best_day_share_pct": 94.6,
-   "pnl_without_best_day": 54.08,
-   "top3_days_pnl": 923.2,
+   "best_day_pnl": 907.77,
+   "best_day_share_pct": 92.7,
+   "pnl_without_best_day": 71.07,
+   "top3_days_pnl": 894.24,
    "by_window": {
     "15m": {
-     "n": 13,
-     "winrate": 0.8462,
-     "pnl": 428.69
+     "n": 12,
+     "winrate": 0.8333,
+     "pnl": 387.54
     },
     "5m": {
      "n": 8,
      "winrate": 1.0,
-     "pnl": 574.65
+     "pnl": 591.3
     }
    },
    "sample_note": "нужно ≥100 закрытых сделок и ≥50 на окно",
@@ -95,47 +94,42 @@
   "mode": "OOS",
   "source": "REAL",
   "engine_version": "1",
-  "windows_seen": 252,
+  "windows_seen": 236,
   "windows_outcome_unknown": 32,
   "funnel": {
-   "windows": 252,
+   "windows": 236,
    "outcome_unknown": 32,
-   "snapshots": 3815,
+   "snapshots": 3290,
    "snapshot_errors": 0,
    "no_price": 0,
-   "ask_up_present": 3348,
-   "ask_dn_present": 3260,
-   "late_window": 1843,
-   "no_signal": 3812,
-   "with_signal": 3,
+   "ask_up_present": 2926,
+   "ask_dn_present": 2728,
+   "late_window": 1498,
+   "no_signal": 3288,
+   "with_signal": 2,
    "blocked_by_risk": 0,
-   "entered": 3
+   "entered": 2
   },
   "metrics": {
-   "signals": 3,
-   "closed": 3,
+   "signals": 2,
+   "closed": 2,
    "blocked": 0,
    "status": "INSUFFICIENT_SAMPLE",
-   "winrate": 0.6667,
-   "pnl": 32.89,
-   "profit_factor": 1.66,
-   "max_drawdown": 50.0,
-   "days": 2,
-   "best_day": "2026-12-17",
-   "best_day_pnl": 45.57,
-   "best_day_share_pct": 138.6,
-   "pnl_without_best_day": -12.68,
-   "top3_days_pnl": 32.89,
+   "winrate": 1.0,
+   "pnl": 81.81,
+   "profit_factor": 99.0,
+   "max_drawdown": 0.0,
+   "days": 1,
+   "best_day": "2026-12-18",
+   "best_day_pnl": 81.81,
+   "best_day_share_pct": 100.0,
+   "pnl_without_best_day": 0.0,
+   "top3_days_pnl": 81.81,
    "by_window": {
     "15m": {
      "n": 2,
-     "winrate": 0.5,
-     "pnl": -4.43
-    },
-    "5m": {
-     "n": 1,
      "winrate": 1.0,
-     "pnl": 37.32
+     "pnl": 81.81
     }
    },
    "sample_note": "нужно ≥100 закрытых сделок и ≥50 на окно",
@@ -144,19 +138,19 @@
   "arena_errors": {}
  },
  "forward_shadow": {
-  "signals": 369,
-  "closed": 369,
+  "signals": 372,
+  "closed": 372,
   "blocked": 0,
   "status": "INSUFFICIENT_SAMPLE",
-  "winrate": 0.8753,
-  "pnl": 12081.23,
-  "profit_factor": 6.25,
+  "winrate": 0.8763,
+  "pnl": 12204.02,
+  "profit_factor": 6.31,
   "max_drawdown": 219.35,
-  "days": 43,
+  "days": 44,
   "best_day": "2026-12-14",
   "best_day_pnl": 3186.51,
-  "best_day_share_pct": 26.4,
-  "pnl_without_best_day": 8894.72,
+  "best_day_share_pct": 26.1,
+  "pnl_without_best_day": 9017.51,
   "top3_days_pnl": 7418.88,
   "by_window": {
    "5m": {
@@ -165,9 +159,9 @@
     "pnl": 3018.45
    },
    "15m": {
-    "n": 265,
-    "winrate": 0.8792,
-    "pnl": 8725.84
+    "n": 268,
+    "winrate": 0.8806,
+    "pnl": 8848.63
    },
    "60m": {
     "n": 9,
