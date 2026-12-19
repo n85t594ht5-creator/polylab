@@ -1,14 +1,6 @@
 {
  "observations": [
   {
-   "at": "2026-10-12T10:44:52Z",
-   "markets": 30,
-   "windows": {
-    "15m": 10,
-    "5m": 20
-   }
-  },
-  {
    "at": "2026-10-12T21:15:21Z",
    "markets": 10,
    "windows": {
@@ -1515,6 +1507,11 @@
    "at": "2026-12-19T11:58:52Z",
    "markets": 0,
    "windows": {}
+  },
+  {
+   "at": "2026-12-19T16:59:36Z",
+   "markets": 0,
+   "windows": {}
   }
  ],
  "windows_ever_seen": {
@@ -1533,11 +1530,11 @@
  "last_seen_examples": {},
  "last_detail": [],
  "observation_window": {
-  "first": "2026-10-12T10:44:52Z",
-  "last": "2026-12-19T11:58:52Z",
+  "first": "2026-10-12T21:15:21Z",
+  "last": "2026-12-19T16:59:36Z",
   "count": 201
  },
- "observation_span_hours": 1633.23,
+ "observation_span_hours": 1627.74,
  "assets_by_window": {},
  "total_observations": 201,
  "status_60m": "OBSERVED",

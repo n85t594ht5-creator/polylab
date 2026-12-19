@@ -1,6 +1,6 @@
 {
  "publish_version": "1",
- "built_at": "2026-12-19T12:43:54Z",
+ "built_at": "2026-12-19T16:59:36Z",
  "mode": "SHADOW",
  "live": false,
  "venues": [
@@ -8,9 +8,9 @@
  ],
  "sources": {
   "dna": {
-   "status": "OK",
-   "count": 800,
-   "note": "",
+   "status": "NO_LOCAL_RAW",
+   "count": 0,
+   "note": "сырые снимки хранятся в артефактах Actions; график строится по последней выгрузке",
    "stale": false
   },
   "moves": {
