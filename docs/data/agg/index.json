@@ -800,9 +800,9 @@
   },
   {
    "day": "2026-12-20",
-   "snapshots": 336,
-   "valid": 336,
-   "moves": 11,
+   "snapshots": 740,
+   "valid": 740,
+   "moves": 35,
    "raw_present": true
   }
  ],
