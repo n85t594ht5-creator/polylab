@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-19T00:02:09Z",
+ "checked_at": "2026-12-20T01:16:42Z",
  "phase": "after",
  "days": {
   "2026-08-28": {
@@ -1011,18 +1011,35 @@
    "previous_raw_rows": null
   },
   "2026-12-18": {
-   "raw_rows": 1652,
+   "raw_rows": 0,
+   "raw_present": false,
+   "raw_truncated": false,
+   "aggregate_snapshots": 1652,
+   "status": "LEGACY_MISSING",
+   "note": "артефакт истёк или потерян до исправления",
+   "previous_raw_rows": null
+  },
+  "2026-12-19": {
+   "raw_rows": 0,
+   "raw_present": false,
+   "raw_truncated": false,
+   "aggregate_snapshots": 0,
+   "status": "LEGACY_MISSING",
+   "note": "артефакт истёк или потерян до исправления",
+   "previous_raw_rows": null
+  },
+  "2026-12-20": {
+   "raw_rows": 336,
    "raw_present": true,
    "raw_truncated": false,
-   "aggregate_snapshots": 1332,
-   "status": "OK",
-   "completeness": 1.0,
+   "aggregate_snapshots": null,
+   "status": "NO_AGGREGATE",
    "previous_raw_rows": null
   }
  },
- "total_raw_rows": 1652,
- "total_aggregate_snapshots": 222531,
- "completeness": 0.0074,
+ "total_raw_rows": 336,
+ "total_aggregate_snapshots": 222851,
+ "completeness": 0.0015,
  "issues": [],
  "legacy": [
   "2026-08-28: raw отсутствует (0 в агрегате)",
@@ -1136,28 +1153,30 @@
   "2026-12-14: raw отсутствует (880 в агрегате)",
   "2026-12-15: raw отсутствует (476 в агрегате)",
   "2026-12-16: raw отсутствует (1324 в агрегате)",
-  "2026-12-17: raw отсутствует (2120 в агрегате)"
+  "2026-12-17: raw отсутствует (2120 в агрегате)",
+  "2026-12-18: raw отсутствует (1652 в агрегате)",
+  "2026-12-19: raw отсутствует (0 в агрегате)"
  ],
- "today": "2026-12-19",
+ "today": "2026-12-20",
  "shrunk": [],
  "verdict": "OK",
  "legacy_verdict": "LEGACY_INCOMPLETE",
  "history": [
   {
-   "at": "2026-12-18T23:37:08Z",
+   "at": "2026-12-20T00:51:41Z",
    "phase": "before",
-   "completeness": 0.006,
+   "completeness": 0.0,
    "verdict": "OK",
-   "total_raw": 1332,
-   "total_agg": 222531
+   "total_raw": 0,
+   "total_agg": 222851
   },
   {
-   "at": "2026-12-19T00:02:09Z",
+   "at": "2026-12-20T01:16:42Z",
    "phase": "after",
-   "completeness": 0.0074,
+   "completeness": 0.0015,
    "verdict": "OK",
-   "total_raw": 1652,
-   "total_agg": 222531
+   "total_raw": 336,
+   "total_agg": 222851
   }
  ]
 }
