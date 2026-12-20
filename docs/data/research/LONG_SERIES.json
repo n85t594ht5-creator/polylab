@@ -1,7 +1,7 @@
 {
  "validator_version": "1",
  "source": "REAL",
- "checked_at": "2026-12-20T04:54:55Z",
+ "checked_at": "2026-12-20T12:07:47Z",
  "days": 115,
  "issues": [],
  "per_day": {
@@ -1860,42 +1860,42 @@
    "raw_incomplete_on_rebuild": false
   },
   "2026-12-20": {
-   "snapshots": 336,
-   "valid": 336,
+   "snapshots": 740,
+   "valid": 740,
    "quality": {
-    "DEGRADED": 111,
-    "GOOD": 155,
-    "INCOMPLETE": 70
+    "DEGRADED": 243,
+    "GOOD": 290,
+    "INCOMPLETE": 207
    },
    "raw_present": true,
    "raw_truncated": false,
    "raw_incomplete_on_rebuild": false,
    "cut_gaps": {
-    "entry_bucket": 34
+    "entry_bucket": 127
    }
   }
  },
  "totals": {
-  "snapshots": 223187,
-  "valid": 207735,
-  "valid_share": 0.9308,
+  "snapshots": 223591,
+  "valid": 208139,
+  "valid_share": 0.9309,
   "quality": {
-   "DEGRADED": 60906,
-   "GOOD": 88355,
-   "INCOMPLETE": 56485,
+   "DEGRADED": 61038,
+   "GOOD": 88490,
+   "INCOMPLETE": 56622,
    "INVALID": 15452,
    "STALE": 1989
   },
   "windows": {
-   "15m": 98626,
-   "5m": 119253,
-   "60m": 5308
+   "15m": 98790,
+   "5m": 119453,
+   "60m": 5348
   },
   "assets": {
-   "BTC": 55892,
-   "ETH": 55757,
-   "SOL": 55783,
-   "XRP": 55755
+   "BTC": 55988,
+   "ETH": 55863,
+   "SOL": 55889,
+   "XRP": 55851
   },
   "unique_markets": 0,
   "duplicate_ids": 0,
@@ -1903,15 +1903,15 @@
   "truncated_days": 0,
   "incomplete_rebuild_days": 106,
   "feature_availability_share": {
-   "acceleration": 0.6689,
+   "acceleration": 0.6688,
    "book_ts_up": 1.0,
-   "depth_10_up": 0.702,
-   "depth_1_up": 0.8624,
-   "imbalance_up": 0.7231,
+   "depth_10_up": 0.7019,
+   "depth_1_up": 0.8622,
+   "imbalance_up": 0.723,
    "liquidity": 1.0,
    "market_volume": 0.0,
-   "spread_up": 0.7231,
-   "volatility": 0.7438
+   "spread_up": 0.723,
+   "volatility": 0.7437
   }
  },
  "verdict": "OK",
@@ -1931,7 +1931,7 @@
   {
    "day": "2026-12-20",
    "status": "RAW_NOT_LOCAL",
-   "stored_snapshots": 336,
+   "stored_snapshots": 740,
    "note": "raw в артефакте; сохранённый агрегат — источник истины"
   }
  ]
