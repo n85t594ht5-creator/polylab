@@ -821,9 +821,9 @@
   },
   {
    "day": "2026-12-23",
-   "snapshots": 448,
-   "valid": 448,
-   "moves": 28,
+   "snapshots": 944,
+   "valid": 944,
+   "moves": 55,
    "raw_present": true
   }
  ],
