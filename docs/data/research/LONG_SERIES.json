@@ -1,7 +1,7 @@
 {
  "validator_version": "1",
  "source": "REAL",
- "checked_at": "2026-12-23T05:56:39Z",
+ "checked_at": "2026-12-23T13:42:34Z",
  "days": 118,
  "issues": [],
  "per_day": {
@@ -1905,42 +1905,42 @@
    }
   },
   "2026-12-23": {
-   "snapshots": 448,
-   "valid": 448,
+   "snapshots": 944,
+   "valid": 944,
    "quality": {
-    "DEGRADED": 148,
-    "GOOD": 151,
-    "INCOMPLETE": 149
+    "DEGRADED": 315,
+    "GOOD": 362,
+    "INCOMPLETE": 267
    },
    "raw_present": true,
    "raw_truncated": false,
    "raw_incomplete_on_rebuild": false,
    "cut_gaps": {
-    "entry_bucket": 46
+    "entry_bucket": 105
    }
   }
  },
  "totals": {
-  "snapshots": 228995,
-  "valid": 213543,
-  "valid_share": 0.9325,
+  "snapshots": 229491,
+  "valid": 214039,
+  "valid_share": 0.9327,
   "quality": {
-   "DEGRADED": 62556,
-   "GOOD": 91359,
-   "INCOMPLETE": 57639,
+   "DEGRADED": 62723,
+   "GOOD": 91570,
+   "INCOMPLETE": 57757,
    "INVALID": 15452,
    "STALE": 1989
   },
   "windows": {
-   "15m": 100922,
-   "5m": 121741,
+   "15m": 101178,
+   "5m": 121981,
    "60m": 6332
   },
   "assets": {
-   "BTC": 57339,
-   "ETH": 57214,
-   "SOL": 57240,
-   "XRP": 57202
+   "BTC": 57463,
+   "ETH": 57338,
+   "SOL": 57364,
+   "XRP": 57326
   },
   "unique_markets": 0,
   "duplicate_ids": 0,
@@ -1948,14 +1948,14 @@
   "truncated_days": 0,
   "incomplete_rebuild_days": 109,
   "feature_availability_share": {
-   "acceleration": 0.6697,
+   "acceleration": 0.6696,
    "book_ts_up": 1.0,
-   "depth_10_up": 0.7043,
+   "depth_10_up": 0.7044,
    "depth_1_up": 0.8634,
-   "imbalance_up": 0.7251,
+   "imbalance_up": 0.7252,
    "liquidity": 1.0,
    "market_volume": 0.0,
-   "spread_up": 0.7251,
+   "spread_up": 0.7252,
    "volatility": 0.7445
   }
  },
@@ -1976,7 +1976,7 @@
   {
    "day": "2026-12-23",
    "status": "RAW_NOT_LOCAL",
-   "stored_snapshots": 448,
+   "stored_snapshots": 944,
    "note": "raw в артефакте; сохранённый агрегат — источник истины"
   }
  ]
