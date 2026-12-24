@@ -1,28 +1,30 @@
 {
- "snapshots": 256,
+ "snapshots": 704,
  "duplicates": 0,
- "markets": 24,
+ "markets": 40,
  "assets": 4,
  "by_window": {
-  "15m": 64,
-  "5m": 192
+  "15m": 208,
+  "5m": 240,
+  "60m": 256
  },
  "quality": {
-  "DEGRADED": 114,
-  "GOOD": 48,
-  "INCOMPLETE": 72,
-  "INVALID": 22
+  "DEGRADED": 169,
+  "INCOMPLETE": 175,
+  "GOOD": 348,
+  "INVALID": 12
  },
- "latency_events": 256,
- "moves": 17,
- "ref_missing": 22,
+ "latency_events": 704,
+ "moves": 39,
+ "ref_missing": 12,
  "latency_quality": {
-  "LOW": 256
+  "LOW": 702,
+  "MEDIUM": 2
  },
  "stale": 0,
- "incomplete": 72,
+ "incomplete": 175,
  "parity": {
-  "checked": 256,
+  "checked": 704,
   "up_mismatch": 0,
   "dn_mismatch": 0,
   "up_missing_live": 0,
@@ -33,14 +35,14 @@
   "signal_row_incomplete": 0
  },
  "api": {
-  "requests": 1006,
+  "requests": 2032,
   "failures": 0,
   "retries": 0,
-  "latency_median_ms": 98.9,
-  "latency_max_ms": 448.0
+  "latency_median_ms": 97.7,
+  "latency_max_ms": 679.5
  },
  "shadow": {
-  "snapshots": 170603,
+  "snapshots": 171295,
   "signals": 387,
   "accepted": 90,
   "reduced": 0,
@@ -60,33 +62,33 @@
  "storage": {
   "raw/dna": {
    "files": 1,
-   "bytes": 41738
+   "bytes": 142655
   },
   "raw/latency": {
    "files": 1,
-   "bytes": 48860
+   "bytes": 183055
   },
   "moves": {
-   "files": 90,
-   "bytes": 902789
+   "files": 89,
+   "bytes": 873851
   },
   "agg": {
-   "files": 119,
-   "bytes": 578624
+   "files": 120,
+   "bytes": 583315
   },
   "state": {
    "files": 3,
-   "bytes": 12916
+   "bytes": 13828
   },
-  "total_bytes": 1584927,
-  "git_tracked_bytes": 1494329,
-  "artifact_bytes": 90598
+  "total_bytes": 1796704,
+  "git_tracked_bytes": 1470994,
+  "artifact_bytes": 325710
  },
- "ids_pruned": 0,
- "ids_kept": 656,
+ "ids_pruned": 656,
+ "ids_kept": 704,
  "duplicates_store": 0,
- "restored_ids": 400,
+ "restored_ids": 656,
  "run_sec": 1500,
  "sample_sec": 15,
- "finished_at": "2026-12-24T00:37:14.760097+00:00"
+ "finished_at": "2026-12-24T09:09:03.576567+00:00"
 }
