@@ -1,29 +1,30 @@
 {
- "snapshots": 640,
+ "snapshots": 650,
  "duplicates": 0,
- "markets": 32,
+ "markets": 35,
  "assets": 4,
  "by_window": {
-  "5m": 240,
-  "60m": 128,
-  "15m": 272
+  "5m": 228,
+  "60m": 190,
+  "15m": 232
  },
  "quality": {
-  "DEGRADED": 160,
-  "GOOD": 341,
-  "INCOMPLETE": 139
+  "DEGRADED": 171,
+  "INCOMPLETE": 108,
+  "GOOD": 359,
+  "INVALID": 12
  },
- "latency_events": 640,
- "moves": 27,
- "ref_missing": 0,
+ "latency_events": 650,
+ "moves": 30,
+ "ref_missing": 12,
  "latency_quality": {
-  "LOW": 638,
-  "MEDIUM": 2
+  "LOW": 649,
+  "MEDIUM": 1
  },
  "stale": 0,
- "incomplete": 139,
+ "incomplete": 108,
  "parity": {
-  "checked": 640,
+  "checked": 650,
   "up_mismatch": 0,
   "dn_mismatch": 0,
   "up_missing_live": 0,
@@ -34,14 +35,14 @@
   "signal_row_incomplete": 0
  },
  "api": {
-  "requests": 1839,
+  "requests": 1882,
   "failures": 0,
   "retries": 0,
-  "latency_median_ms": 151.6,
-  "latency_max_ms": 476.7
+  "latency_median_ms": 94.0,
+  "latency_max_ms": 500.9
  },
  "shadow": {
-  "snapshots": 176616,
+  "snapshots": 177254,
   "signals": 392,
   "accepted": 91,
   "reduced": 0,
@@ -61,33 +62,33 @@
  "storage": {
   "raw/dna": {
    "files": 1,
-   "bytes": 190902
+   "bytes": 283883
   },
   "raw/latency": {
    "files": 1,
-   "bytes": 262552
+   "bytes": 386484
   },
   "moves": {
    "files": 89,
-   "bytes": 868659
+   "bytes": 873241
   },
   "agg": {
    "files": 122,
-   "bytes": 594222
+   "bytes": 594311
   },
   "state": {
    "files": 3,
-   "bytes": 12612
+   "bytes": 14170
   },
-  "total_bytes": 1928947,
-  "git_tracked_bytes": 1475493,
-  "artifact_bytes": 453454
+  "total_bytes": 2152089,
+  "git_tracked_bytes": 1481722,
+  "artifact_bytes": 670367
  },
- "ids_pruned": 976,
- "ids_kept": 640,
+ "ids_pruned": 1304,
+ "ids_kept": 722,
  "duplicates_store": 0,
- "restored_ids": 976,
+ "restored_ids": 1376,
  "run_sec": 1500,
  "sample_sec": 15,
- "finished_at": "2026-12-26T13:17:04.130513+00:00"
+ "finished_at": "2026-12-26T19:12:37.251503+00:00"
 }
