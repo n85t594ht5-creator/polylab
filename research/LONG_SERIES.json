@@ -1,7 +1,7 @@
 {
  "validator_version": "1",
  "source": "REAL",
- "checked_at": "2026-12-26T17:39:00Z",
+ "checked_at": "2026-12-26T21:45:52Z",
  "days": 121,
  "issues": [],
  "per_day": {
@@ -1954,42 +1954,44 @@
    }
   },
   "2026-12-26": {
-   "snapshots": 1376,
-   "valid": 1376,
+   "snapshots": 2026,
+   "valid": 2014,
    "quality": {
-    "DEGRADED": 347,
-    "GOOD": 760,
-    "INCOMPLETE": 269
+    "DEGRADED": 518,
+    "GOOD": 1119,
+    "INCOMPLETE": 377,
+    "INVALID": 12
    },
    "raw_present": true,
    "raw_truncated": false,
    "raw_incomplete_on_rebuild": false,
    "cut_gaps": {
-    "entry_bucket": 218
+    "entry_bucket": 252,
+    "move_bucket": 12
    }
   }
  },
  "totals": {
-  "snapshots": 235935,
-  "valid": 220386,
-  "valid_share": 0.9341,
+  "snapshots": 236585,
+  "valid": 221024,
+  "valid_share": 0.9342,
   "quality": {
-   "DEGRADED": 64443,
-   "GOOD": 94649,
-   "INCOMPLETE": 59305,
-   "INVALID": 15549,
+   "DEGRADED": 64614,
+   "GOOD": 95008,
+   "INCOMPLETE": 59413,
+   "INVALID": 15561,
    "STALE": 1989
   },
   "windows": {
-   "15m": 103402,
-   "5m": 124357,
-   "60m": 8176
+   "15m": 103634,
+   "5m": 124585,
+   "60m": 8366
   },
   "assets": {
-   "BTC": 59074,
-   "ETH": 58949,
-   "SOL": 58975,
-   "XRP": 58937
+   "BTC": 59246,
+   "ETH": 59105,
+   "SOL": 59147,
+   "XRP": 59087
   },
   "unique_markets": 0,
   "duplicate_ids": 0,
@@ -1997,15 +1999,15 @@
   "truncated_days": 0,
   "incomplete_rebuild_days": 112,
   "feature_availability_share": {
-   "acceleration": 0.6707,
+   "acceleration": 0.6709,
    "book_ts_up": 1.0,
-   "depth_10_up": 0.7043,
-   "depth_1_up": 0.8635,
-   "imbalance_up": 0.7261,
+   "depth_10_up": 0.7042,
+   "depth_1_up": 0.8637,
+   "imbalance_up": 0.7264,
    "liquidity": 1.0,
    "market_volume": 0.0,
-   "spread_up": 0.7261,
-   "volatility": 0.7456
+   "spread_up": 0.7264,
+   "volatility": 0.7458
   }
  },
  "verdict": "OK",
@@ -2025,7 +2027,7 @@
   {
    "day": "2026-12-26",
    "status": "RAW_NOT_LOCAL",
-   "stored_snapshots": 1376,
+   "stored_snapshots": 2026,
    "note": "raw в артефакте; сохранённый агрегат — источник истины"
   }
  ]
