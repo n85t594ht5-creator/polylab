@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T00:18:33Z",
+ "checked_at": "2026-12-26T06:07:14Z",
  "phase": "after",
  "days": {
   "2026-08-28": {
@@ -1074,26 +1074,27 @@
    "previous_raw_rows": null
   },
   "2026-12-25": {
-   "raw_rows": 2572,
-   "raw_present": true,
+   "raw_rows": 0,
+   "raw_present": false,
    "raw_truncated": false,
-   "aggregate_snapshots": 2292,
-   "status": "OK",
-   "completeness": 1.0,
+   "aggregate_snapshots": 2572,
+   "status": "LEGACY_MISSING",
+   "note": "артефакт истёк или потерян до исправления",
    "previous_raw_rows": null
   },
   "2026-12-26": {
-   "raw_rows": 312,
+   "raw_rows": 736,
    "raw_present": true,
    "raw_truncated": false,
-   "aggregate_snapshots": null,
-   "status": "NO_AGGREGATE",
+   "aggregate_snapshots": 312,
+   "status": "OK",
+   "completeness": 1.0,
    "previous_raw_rows": null
   }
  },
- "total_raw_rows": 2884,
- "total_aggregate_snapshots": 234279,
- "completeness": 0.0123,
+ "total_raw_rows": 736,
+ "total_aggregate_snapshots": 234871,
+ "completeness": 0.0031,
  "issues": [],
  "legacy": [
   "2026-08-28: raw отсутствует (0 в агрегате)",
@@ -1214,7 +1215,8 @@
   "2026-12-21: raw отсутствует (1756 в агрегате)",
   "2026-12-22: raw отсутствует (2072 в агрегате)",
   "2026-12-23: raw отсутствует (1344 в агрегате)",
-  "2026-12-24: raw отсутствует (2096 в агрегате)"
+  "2026-12-24: raw отсутствует (2096 в агрегате)",
+  "2026-12-25: raw отсутствует (2572 в агрегате)"
  ],
  "today": "2026-12-26",
  "shrunk": [],
@@ -1222,20 +1224,20 @@
  "legacy_verdict": "LEGACY_INCOMPLETE",
  "history": [
   {
-   "at": "2026-12-25T23:53:33Z",
+   "at": "2026-12-26T05:42:14Z",
    "phase": "before",
-   "completeness": 0.0098,
-   "verdict": "OK",
-   "total_raw": 2292,
-   "total_agg": 234279
+   "completeness": 0.0,
+   "verdict": "RAW_INCOMPLETE",
+   "total_raw": 0,
+   "total_agg": 234871
   },
   {
-   "at": "2026-12-26T00:18:33Z",
+   "at": "2026-12-26T06:07:14Z",
    "phase": "after",
-   "completeness": 0.0123,
+   "completeness": 0.0031,
    "verdict": "OK",
-   "total_raw": 2884,
-   "total_agg": 234279
+   "total_raw": 736,
+   "total_agg": 234871
   }
  ]
 }
