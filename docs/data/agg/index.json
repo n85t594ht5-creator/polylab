@@ -835,9 +835,16 @@
   },
   {
    "day": "2026-12-25",
-   "snapshots": 2292,
-   "valid": 2241,
-   "moves": 59,
+   "snapshots": 2572,
+   "valid": 2509,
+   "moves": 62,
+   "raw_present": true
+  },
+  {
+   "day": "2026-12-26",
+   "snapshots": 312,
+   "valid": 300,
+   "moves": 23,
    "raw_present": true
   }
  ],

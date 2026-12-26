@@ -1,30 +1,30 @@
 {
- "snapshots": 688,
+ "snapshots": 592,
  "duplicates": 0,
- "markets": 32,
+ "markets": 36,
  "assets": 4,
  "by_window": {
-  "60m": 236,
   "5m": 240,
-  "15m": 212
+  "60m": 104,
+  "15m": 248
  },
  "quality": {
-  "DEGRADED": 197,
-  "GOOD": 402,
-  "INVALID": 36,
-  "INCOMPLETE": 53
+  "DEGRADED": 177,
+  "INCOMPLETE": 116,
+  "GOOD": 275,
+  "INVALID": 24
  },
- "latency_events": 688,
- "moves": 19,
- "ref_missing": 36,
+ "latency_events": 592,
+ "moves": 30,
+ "ref_missing": 24,
  "latency_quality": {
-  "LOW": 687,
-  "MEDIUM": 1
+  "LOW": 590,
+  "MEDIUM": 2
  },
  "stale": 0,
- "incomplete": 53,
+ "incomplete": 116,
  "parity": {
-  "checked": 688,
+  "checked": 592,
   "up_mismatch": 0,
   "dn_mismatch": 0,
   "up_missing_live": 0,
@@ -35,14 +35,14 @@
   "signal_row_incomplete": 0
  },
  "api": {
-  "requests": 1955,
+  "requests": 1782,
   "failures": 0,
   "retries": 0,
-  "latency_median_ms": 119.6,
-  "latency_max_ms": 366.8
+  "latency_median_ms": 118.1,
+  "latency_max_ms": 557.5
  },
  "shadow": {
-  "snapshots": 174672,
+  "snapshots": 175240,
   "signals": 392,
   "accepted": 91,
   "reduced": 0,
@@ -61,34 +61,34 @@
  },
  "storage": {
   "raw/dna": {
-   "files": 1,
-   "bytes": 326716
+   "files": 2,
+   "bytes": 411714
   },
   "raw/latency": {
-   "files": 1,
-   "bytes": 437330
+   "files": 2,
+   "bytes": 550327
   },
   "moves": {
-   "files": 89,
-   "bytes": 868402
+   "files": 90,
+   "bytes": 874228
   },
   "agg": {
    "files": 121,
-   "bytes": 589296
+   "bytes": 589338
   },
   "state": {
    "files": 3,
-   "bytes": 13524
+   "bytes": 24772
   },
-  "total_bytes": 2235268,
-  "git_tracked_bytes": 1471222,
-  "artifact_bytes": 764046
+  "total_bytes": 2450379,
+  "git_tracked_bytes": 1488338,
+  "artifact_bytes": 962041
  },
  "ids_pruned": 1604,
- "ids_kept": 688,
+ "ids_kept": 1280,
  "duplicates_store": 0,
- "restored_ids": 1604,
+ "restored_ids": 2292,
  "run_sec": 1500,
  "sample_sec": 15,
- "finished_at": "2026-12-25T20:10:16.658373+00:00"
+ "finished_at": "2026-12-26T00:18:33.581972+00:00"
 }
