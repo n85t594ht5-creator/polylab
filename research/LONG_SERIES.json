@@ -1,7 +1,7 @@
 {
  "validator_version": "1",
  "source": "REAL",
- "checked_at": "2026-12-26T09:52:16Z",
+ "checked_at": "2026-12-26T17:39:00Z",
  "days": 121,
  "issues": [],
  "per_day": {
@@ -1954,42 +1954,42 @@
    }
   },
   "2026-12-26": {
-   "snapshots": 736,
-   "valid": 736,
+   "snapshots": 1376,
+   "valid": 1376,
    "quality": {
-    "DEGRADED": 187,
-    "GOOD": 419,
-    "INCOMPLETE": 130
+    "DEGRADED": 347,
+    "GOOD": 760,
+    "INCOMPLETE": 269
    },
    "raw_present": true,
    "raw_truncated": false,
    "raw_incomplete_on_rebuild": false,
    "cut_gaps": {
-    "entry_bucket": 89
+    "entry_bucket": 218
    }
   }
  },
  "totals": {
-  "snapshots": 235295,
-  "valid": 219746,
-  "valid_share": 0.9339,
+  "snapshots": 235935,
+  "valid": 220386,
+  "valid_share": 0.9341,
   "quality": {
-   "DEGRADED": 64283,
-   "GOOD": 94308,
-   "INCOMPLETE": 59166,
+   "DEGRADED": 64443,
+   "GOOD": 94649,
+   "INCOMPLETE": 59305,
    "INVALID": 15549,
    "STALE": 1989
   },
   "windows": {
-   "15m": 103130,
-   "5m": 124117,
-   "60m": 8048
+   "15m": 103402,
+   "5m": 124357,
+   "60m": 8176
   },
   "assets": {
-   "BTC": 58914,
-   "ETH": 58789,
-   "SOL": 58815,
-   "XRP": 58777
+   "BTC": 59074,
+   "ETH": 58949,
+   "SOL": 58975,
+   "XRP": 58937
   },
   "unique_markets": 0,
   "duplicate_ids": 0,
@@ -1997,15 +1997,15 @@
   "truncated_days": 0,
   "incomplete_rebuild_days": 112,
   "feature_availability_share": {
-   "acceleration": 0.6705,
+   "acceleration": 0.6707,
    "book_ts_up": 1.0,
-   "depth_10_up": 0.7048,
-   "depth_1_up": 0.8637,
-   "imbalance_up": 0.7259,
+   "depth_10_up": 0.7043,
+   "depth_1_up": 0.8635,
+   "imbalance_up": 0.7261,
    "liquidity": 1.0,
    "market_volume": 0.0,
-   "spread_up": 0.7259,
-   "volatility": 0.7455
+   "spread_up": 0.7261,
+   "volatility": 0.7456
   }
  },
  "verdict": "OK",
@@ -2025,7 +2025,7 @@
   {
    "day": "2026-12-26",
    "status": "RAW_NOT_LOCAL",
-   "stored_snapshots": 736,
+   "stored_snapshots": 1376,
    "note": "raw в артефакте; сохранённый агрегат — источник истины"
   }
  ]
