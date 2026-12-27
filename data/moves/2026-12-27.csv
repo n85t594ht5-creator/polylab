@@ -1,0 +1,2 @@
+move_id,detected_at,market_id,asset,window,move_start,initial_move,duration_so_far_sec,acceleration_so_far,elapsed_at_detect,direction,entry_ask_at_detect,volatility_at_detect,outcome_ready,move_end,move_duration_sec,max_continuation,max_reversal,time_to_reversal_sec,final_direction,resolution,schema_version,collector_version
+8044793@1798329264,2026-12-26T23:54:24.286412+00:00,8044793,ETH,5m,2026-12-26T23:50:00+00:00,0.000539,264.3,1.1471,0.881,UP,,0.0001217,1,2026-12-26T23:55:00+00:00,35.7,0.000799,0.000539,,UP,CONTINUED,2,0.1.0

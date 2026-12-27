@@ -1,30 +1,29 @@
 {
- "snapshots": 650,
+ "snapshots": 328,
  "duplicates": 0,
- "markets": 35,
+ "markets": 20,
  "assets": 4,
  "by_window": {
-  "5m": 228,
-  "60m": 190,
-  "15m": 232
+  "15m": 136,
+  "5m": 192
  },
  "quality": {
-  "DEGRADED": 171,
-  "INCOMPLETE": 108,
-  "GOOD": 359,
-  "INVALID": 12
+  "DEGRADED": 107,
+  "INVALID": 12,
+  "GOOD": 153,
+  "INCOMPLETE": 56
  },
- "latency_events": 650,
- "moves": 30,
+ "latency_events": 328,
+ "moves": 12,
  "ref_missing": 12,
  "latency_quality": {
-  "LOW": 649,
-  "MEDIUM": 1
+  "LOW": 326,
+  "MEDIUM": 2
  },
  "stale": 0,
- "incomplete": 108,
+ "incomplete": 56,
  "parity": {
-  "checked": 650,
+  "checked": 328,
   "up_mismatch": 0,
   "dn_mismatch": 0,
   "up_missing_live": 0,
@@ -35,14 +34,14 @@
   "signal_row_incomplete": 0
  },
  "api": {
-  "requests": 1882,
+  "requests": 1119,
   "failures": 0,
   "retries": 0,
-  "latency_median_ms": 94.0,
-  "latency_max_ms": 500.9
+  "latency_median_ms": 97.1,
+  "latency_max_ms": 370.2
  },
  "shadow": {
-  "snapshots": 177254,
+  "snapshots": 177570,
   "signals": 392,
   "accepted": 91,
   "reduced": 0,
@@ -62,33 +61,33 @@
  "storage": {
   "raw/dna": {
    "files": 1,
-   "bytes": 283883
+   "bytes": 334972
   },
   "raw/latency": {
    "files": 1,
-   "bytes": 386484
+   "bytes": 448949
   },
   "moves": {
-   "files": 89,
-   "bytes": 873241
+   "files": 90,
+   "bytes": 876151
   },
   "agg": {
    "files": 122,
-   "bytes": 594311
+   "bytes": 594664
   },
   "state": {
    "files": 3,
-   "bytes": 14170
+   "bytes": 19034
   },
-  "total_bytes": 2152089,
-  "git_tracked_bytes": 1481722,
-  "artifact_bytes": 670367
+  "total_bytes": 2273770,
+  "git_tracked_bytes": 1489849,
+  "artifact_bytes": 783921
  },
- "ids_pruned": 1304,
- "ids_kept": 722,
+ "ids_pruned": 1376,
+ "ids_kept": 978,
  "duplicates_store": 0,
- "restored_ids": 1376,
+ "restored_ids": 2026,
  "run_sec": 1500,
  "sample_sec": 15,
- "finished_at": "2026-12-26T19:12:37.251503+00:00"
+ "finished_at": "2026-12-27T00:01:39.439669+00:00"
 }
