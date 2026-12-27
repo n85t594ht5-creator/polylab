@@ -849,10 +849,10 @@
   },
   {
    "day": "2026-12-27",
-   "snapshots": 0,
-   "valid": 0,
-   "moves": 1,
-   "raw_present": false
+   "snapshots": 1692,
+   "valid": 1668,
+   "moves": 14,
+   "raw_present": true
   }
  ],
  "agg_version": "1"
