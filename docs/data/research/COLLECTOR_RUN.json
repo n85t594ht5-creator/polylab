@@ -1,91 +1,93 @@
 {
- "snapshots": 256,
+ "snapshots": 640,
  "duplicates": 0,
- "markets": 28,
+ "markets": 32,
  "assets": 4,
  "by_window": {
-  "15m": 64,
-  "5m": 192
+  "15m": 276,
+  "5m": 240,
+  "60m": 124
  },
  "quality": {
-  "INCOMPLETE": 73,
-  "DEGRADED": 104,
-  "GOOD": 79
+  "DEGRADED": 174,
+  "GOOD": 362,
+  "INCOMPLETE": 104
  },
- "latency_events": 256,
- "moves": 28,
+ "latency_events": 640,
+ "moves": 30,
  "ref_missing": 0,
  "latency_quality": {
-  "LOW": 256
+  "LOW": 636,
+  "MEDIUM": 4
  },
  "stale": 0,
- "incomplete": 73,
+ "incomplete": 104,
  "parity": {
-  "checked": 256,
+  "checked": 640,
   "up_mismatch": 0,
   "dn_mismatch": 0,
   "up_missing_live": 0,
   "up_missing_row": 0,
   "dn_missing_live": 0,
   "dn_missing_row": 0,
-  "signal_snapshots": 0,
+  "signal_snapshots": 7,
   "signal_row_incomplete": 0
  },
  "api": {
-  "requests": 980,
+  "requests": 1845,
   "failures": 0,
   "retries": 0,
-  "latency_median_ms": 104.6,
-  "latency_max_ms": 490.3
+  "latency_median_ms": 159.4,
+  "latency_max_ms": 814.6
  },
  "shadow": {
-  "snapshots": 178158,
-  "signals": 392,
-  "accepted": 91,
+  "snapshots": 178798,
+  "signals": 399,
+  "accepted": 92,
   "reduced": 0,
-  "rejected": 301,
+  "rejected": 307,
   "conflicts": 0,
-  "resolved": 392,
+  "resolved": 399,
   "by_strategy": {
    "momentum_late_window": {
-    "signals": 392,
-    "accepted": 91,
-    "rejected": 301,
-    "resolved": 392
+    "signals": 399,
+    "accepted": 92,
+    "rejected": 307,
+    "resolved": 399
    }
   },
   "errors": {}
  },
  "storage": {
   "raw/dna": {
-   "files": 2,
-   "bytes": 293577
+   "files": 1,
+   "bytes": 94500
   },
   "raw/latency": {
-   "files": 2,
-   "bytes": 371583
+   "files": 1,
+   "bytes": 122196
   },
   "moves": {
-   "files": 90,
-   "bytes": 872199
+   "files": 89,
+   "bytes": 873963
   },
   "agg": {
-   "files": 123,
-   "bytes": 599778
+   "files": 124,
+   "bytes": 603709
   },
   "state": {
    "files": 3,
-   "bytes": 11624
+   "bytes": 12612
   },
-  "total_bytes": 2148761,
-  "git_tracked_bytes": 1483601,
-  "artifact_bytes": 665160
+  "total_bytes": 1706980,
+  "git_tracked_bytes": 1490284,
+  "artifact_bytes": 216696
  },
- "ids_pruned": 1360,
- "ids_kept": 588,
+ "ids_pruned": 588,
+ "ids_kept": 640,
  "duplicates_store": 0,
- "restored_ids": 1692,
+ "restored_ids": 588,
  "run_sec": 1500,
  "sample_sec": 15,
- "finished_at": "2026-12-28T00:09:35.926066+00:00"
+ "finished_at": "2026-12-28T06:31:53.239891+00:00"
 }
