@@ -1,27 +1,30 @@
 {
- "snapshots": 284,
+ "snapshots": 864,
  "duplicates": 0,
- "markets": 20,
+ "markets": 32,
  "assets": 4,
  "by_window": {
-  "5m": 192,
-  "15m": 92
+  "15m": 224,
+  "60m": 400,
+  "5m": 240
  },
  "quality": {
-  "DEGRADED": 99,
-  "GOOD": 110,
-  "INCOMPLETE": 75
+  "DEGRADED": 168,
+  "GOOD": 565,
+  "INVALID": 36,
+  "INCOMPLETE": 95
  },
- "latency_events": 284,
- "moves": 20,
- "ref_missing": 0,
+ "latency_events": 864,
+ "moves": 27,
+ "ref_missing": 36,
  "latency_quality": {
-  "LOW": 284
+  "LOW": 858,
+  "MEDIUM": 6
  },
  "stale": 0,
- "incomplete": 75,
+ "incomplete": 95,
  "parity": {
-  "checked": 284,
+  "checked": 864,
   "up_mismatch": 0,
   "dn_mismatch": 0,
   "up_missing_live": 0,
@@ -32,14 +35,14 @@
   "signal_row_incomplete": 0
  },
  "api": {
-  "requests": 1024,
+  "requests": 2326,
   "failures": 0,
-  "retries": 0,
-  "latency_median_ms": 164.8,
-  "latency_max_ms": 731.0
+  "retries": 1,
+  "latency_median_ms": 98.3,
+  "latency_max_ms": 265.1
  },
  "shadow": {
-  "snapshots": 179518,
+  "snapshots": 180346,
   "signals": 399,
   "accepted": 92,
   "reduced": 0,
@@ -59,33 +62,33 @@
  "storage": {
   "raw/dna": {
    "files": 1,
-   "bytes": 46456
+   "bytes": 171527
   },
   "raw/latency": {
    "files": 1,
-   "bytes": 54206
+   "bytes": 219030
   },
   "moves": {
-   "files": 90,
-   "bytes": 883146
+   "files": 89,
+   "bytes": 874550
   },
   "agg": {
-   "files": 124,
-   "bytes": 604760
+   "files": 125,
+   "bytes": 609159
   },
   "state": {
    "files": 3,
-   "bytes": 5848
+   "bytes": 16868
   },
-  "total_bytes": 1594416,
-  "git_tracked_bytes": 1493754,
-  "artifact_bytes": 100662
+  "total_bytes": 1891134,
+  "git_tracked_bytes": 1500577,
+  "artifact_bytes": 390557
  },
- "ids_pruned": 436,
- "ids_kept": 284,
+ "ids_pruned": 284,
+ "ids_kept": 864,
  "duplicates_store": 0,
- "restored_ids": 436,
+ "restored_ids": 284,
  "run_sec": 1500,
  "sample_sec": 15,
- "finished_at": "2026-12-29T02:11:49.284451+00:00"
+ "finished_at": "2026-12-29T09:50:04.979786+00:00"
 }
