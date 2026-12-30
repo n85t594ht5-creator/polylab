@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-29T18:19:44Z",
+ "checked_at": "2026-12-30T22:24:49Z",
  "phase": "after",
  "days": {
   "2026-08-28": {
@@ -1110,18 +1110,26 @@
    "previous_raw_rows": null
   },
   "2026-12-29": {
-   "raw_rows": 1484,
+   "raw_rows": 0,
+   "raw_present": false,
+   "raw_truncated": false,
+   "aggregate_snapshots": 1484,
+   "status": "LEGACY_MISSING",
+   "note": "артефакт истёк или потерян до исправления",
+   "previous_raw_rows": null
+  },
+  "2026-12-30": {
+   "raw_rows": 1708,
    "raw_present": true,
    "raw_truncated": false,
-   "aggregate_snapshots": 1148,
-   "status": "OK",
-   "completeness": 1.0,
+   "aggregate_snapshots": null,
+   "status": "NO_AGGREGATE",
    "previous_raw_rows": null
   }
  },
- "total_raw_rows": 1484,
- "total_aggregate_snapshots": 240941,
- "completeness": 0.0062,
+ "total_raw_rows": 1708,
+ "total_aggregate_snapshots": 241277,
+ "completeness": 0.0071,
  "issues": [],
  "legacy": [
   "2026-08-28: raw отсутствует (0 в агрегате)",
@@ -1246,28 +1254,29 @@
   "2026-12-25: raw отсутствует (2572 в агрегате)",
   "2026-12-26: raw отсутствует (2354 в агрегате)",
   "2026-12-27: raw отсутствует (1804 в агрегате)",
-  "2026-12-28: raw отсутствует (1076 в агрегате)"
+  "2026-12-28: raw отсутствует (1076 в агрегате)",
+  "2026-12-29: raw отсутствует (1484 в агрегате)"
  ],
- "today": "2026-12-29",
+ "today": "2026-12-30",
  "shrunk": [],
  "verdict": "OK",
  "legacy_verdict": "LEGACY_INCOMPLETE",
  "history": [
   {
-   "at": "2026-12-29T17:54:43Z",
+   "at": "2026-12-30T21:59:49Z",
    "phase": "before",
-   "completeness": 0.0048,
+   "completeness": 0.0052,
    "verdict": "OK",
-   "total_raw": 1148,
-   "total_agg": 240941
+   "total_raw": 1256,
+   "total_agg": 241277
   },
   {
-   "at": "2026-12-29T18:19:44Z",
+   "at": "2026-12-30T22:24:49Z",
    "phase": "after",
-   "completeness": 0.0062,
+   "completeness": 0.0071,
    "verdict": "OK",
-   "total_raw": 1484,
-   "total_agg": 240941
+   "total_raw": 1708,
+   "total_agg": 241277
   }
  ]
 }
