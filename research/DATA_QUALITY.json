@@ -4,7 +4,7 @@
   {
    "area": "Целостность длинной серии",
    "status": "CONFIRMED",
-   "detail": "126 дней, 244501 снимков, валидных 228844 (94%), дублей id 0",
+   "detail": "126 дней, 244837 снимков, валидных 229180 (94%), дублей id 0",
    "note": "",
    "source": "REAL"
   },
@@ -46,7 +46,7 @@
   {
    "area": "60-минутные окна",
    "status": "OBSERVED",
-   "detail": "наблюдений 201, окна за всё время: {'5m': 10548, '15m': 3307, '240m': 89, '60m': 170}",
+   "detail": "наблюдений 201, окна за всё время: {'5m': 10568, '15m': 3312, '240m': 89, '60m': 170}",
    "note": "60-минутные окна наблюдались",
    "source": "REAL"
   },
@@ -60,7 +60,7 @@
   {
    "area": "Покрытие и полнота",
    "status": "SUPPORTED",
-   "detail": "GOOD 99347 · DEGRADED 66673 · INCOMPLETE 60835 · INVALID 15657; активов 4, окон 3, рынков 0",
+   "detail": "GOOD 99488 · DEGRADED 66781 · INCOMPLETE 60922 · INVALID 15657; активов 4, окон 3, рынков 0",
    "note": "INVALID = не получена опорная цена; нулями не заменяется",
    "source": "REAL"
   },
@@ -73,29 +73,29 @@
   }
  ],
  "coverage": {
-  "total_snapshots": 244501,
-  "valid": 228844,
-  "GOOD": 99347,
-  "DEGRADED": 66673,
-  "INCOMPLETE": 60835,
+  "total_snapshots": 244837,
+  "valid": 229180,
+  "GOOD": 99488,
+  "DEGRADED": 66781,
+  "INCOMPLETE": 60922,
   "INVALID": 15657,
   "by_asset": {
-   "BTC": 61227,
-   "ETH": 61086,
-   "SOL": 61124,
-   "XRP": 61064
+   "BTC": 61311,
+   "ETH": 61170,
+   "SOL": 61208,
+   "XRP": 61148
   },
   "by_window": {
-   "15m": 106530,
-   "5m": 127857,
+   "15m": 106674,
+   "5m": 128049,
    "60m": 10114
   },
   "unique_markets": 0,
   "feature_availability_share": {
-   "acceleration": 0.6724,
+   "acceleration": 0.6723,
    "book_ts_up": 1.0,
    "depth_10_up": 0.7043,
-   "depth_1_up": 0.8647,
+   "depth_1_up": 0.8646,
    "imbalance_up": 0.7293,
    "liquidity": 1.0,
    "market_volume": 0.0,
@@ -109,5 +109,5 @@
   "missing_reference_prices": 15657,
   "missing_volume": "UNAVAILABLE (источник не отдаёт)"
  },
- "built_at": "2026-12-31T14:30:38Z"
+ "built_at": "2026-12-31T21:22:09Z"
 }
