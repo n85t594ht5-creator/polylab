@@ -276,6 +276,10 @@
   "spread_up": 1343,
   "volatility": 1308
  },
+ "last_rebuild_attempt": {
+  "at": "2026-12-31T02:57:29Z",
+  "snapshots_seen": 0
+ },
  "latency": {
   "n": 1708,
   "quality": {
@@ -323,7 +327,10 @@
   "INCOMPLETE": 360,
   "INVALID": 24
  },
+ "raw_completeness": 0.0,
+ "raw_incomplete_on_rebuild": true,
  "raw_present": true,
+ "raw_rows_seen": 0,
  "raw_truncated": false,
  "snapshots": 1708,
  "valid": 1684

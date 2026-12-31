@@ -1,6 +1,6 @@
 {
  "publish_version": "1",
- "built_at": "2026-12-30T22:24:49Z",
+ "built_at": "2026-12-31T02:57:29Z",
  "mode": "SHADOW",
  "live": false,
  "venues": [
@@ -15,7 +15,7 @@
   },
   "moves": {
    "status": "OK",
-   "count": 1328,
+   "count": 1327,
    "note": "",
    "stale": false
   },
