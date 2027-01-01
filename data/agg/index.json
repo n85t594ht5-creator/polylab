@@ -884,9 +884,9 @@
   },
   {
    "day": "2027-01-01",
-   "snapshots": 1388,
-   "valid": 1364,
-   "moves": 48,
+   "snapshots": 1956,
+   "valid": 1932,
+   "moves": 72,
    "raw_present": true
   }
  ],
