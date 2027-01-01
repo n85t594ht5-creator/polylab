@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-31T21:18:54Z",
+ "checked_at": "2027-01-01T03:05:47Z",
  "phase": "after",
  "days": {
   "2026-08-28": {
@@ -1128,18 +1128,26 @@
    "previous_raw_rows": null
   },
   "2026-12-31": {
-   "raw_rows": 1852,
+   "raw_rows": 0,
+   "raw_present": false,
+   "raw_truncated": false,
+   "aggregate_snapshots": 1852,
+   "status": "LEGACY_MISSING",
+   "note": "артефакт истёк или потерян до исправления",
+   "previous_raw_rows": null
+  },
+  "2027-01-01": {
+   "raw_rows": 760,
    "raw_present": true,
    "raw_truncated": false,
-   "aggregate_snapshots": 1516,
-   "status": "OK",
-   "completeness": 1.0,
+   "aggregate_snapshots": null,
+   "status": "NO_AGGREGATE",
    "previous_raw_rows": null
   }
  },
- "total_raw_rows": 1852,
- "total_aggregate_snapshots": 244501,
- "completeness": 0.0076,
+ "total_raw_rows": 760,
+ "total_aggregate_snapshots": 244837,
+ "completeness": 0.0031,
  "issues": [],
  "legacy": [
   "2026-08-28: raw отсутствует (0 в агрегате)",
@@ -1266,28 +1274,29 @@
   "2026-12-27: raw отсутствует (1804 в агрегате)",
   "2026-12-28: raw отсутствует (1076 в агрегате)",
   "2026-12-29: raw отсутствует (1484 в агрегате)",
-  "2026-12-30: raw отсутствует (1708 в агрегате)"
+  "2026-12-30: raw отсутствует (1708 в агрегате)",
+  "2026-12-31: raw отсутствует (1852 в агрегате)"
  ],
- "today": "2026-12-31",
+ "today": "2027-01-01",
  "shrunk": [],
  "verdict": "OK",
  "legacy_verdict": "LEGACY_INCOMPLETE",
  "history": [
   {
-   "at": "2026-12-31T20:53:54Z",
+   "at": "2027-01-01T02:40:47Z",
    "phase": "before",
-   "completeness": 0.0062,
+   "completeness": 0.0,
    "verdict": "OK",
-   "total_raw": 1516,
-   "total_agg": 244501
+   "total_raw": 0,
+   "total_agg": 244837
   },
   {
-   "at": "2026-12-31T21:18:54Z",
+   "at": "2027-01-01T03:05:47Z",
    "phase": "after",
-   "completeness": 0.0076,
+   "completeness": 0.0031,
    "verdict": "OK",
-   "total_raw": 1852,
-   "total_agg": 244501
+   "total_raw": 760,
+   "total_agg": 244837
   }
  ]
 }
