@@ -1,30 +1,29 @@
 {
- "snapshots": 760,
+ "snapshots": 628,
  "duplicates": 0,
- "markets": 32,
+ "markets": 36,
  "assets": 4,
  "by_window": {
-  "15m": 212,
-  "60m": 308,
-  "5m": 240
+  "5m": 240,
+  "15m": 228,
+  "60m": 160
  },
  "quality": {
-  "DEGRADED": 175,
-  "GOOD": 443,
-  "INCOMPLETE": 118,
-  "INVALID": 24
+  "INCOMPLETE": 159,
+  "DEGRADED": 169,
+  "GOOD": 300
  },
- "latency_events": 760,
- "moves": 28,
- "ref_missing": 24,
+ "latency_events": 628,
+ "moves": 27,
+ "ref_missing": 0,
  "latency_quality": {
-  "LOW": 758,
-  "MEDIUM": 2
+  "LOW": 618,
+  "MEDIUM": 10
  },
  "stale": 0,
- "incomplete": 118,
+ "incomplete": 159,
  "parity": {
-  "checked": 760,
+  "checked": 628,
   "up_mismatch": 0,
   "dn_mismatch": 0,
   "up_missing_live": 0,
@@ -35,14 +34,14 @@
   "signal_row_incomplete": 0
  },
  "api": {
-  "requests": 2112,
+  "requests": 1816,
   "failures": 0,
   "retries": 0,
-  "latency_median_ms": 94.9,
-  "latency_max_ms": 432.4
+  "latency_median_ms": 149.1,
+  "latency_max_ms": 437.5
  },
  "shadow": {
-  "snapshots": 183722,
+  "snapshots": 184350,
   "signals": 400,
   "accepted": 93,
   "reduced": 0,
@@ -62,33 +61,33 @@
  "storage": {
   "raw/dna": {
    "files": 1,
-   "bytes": 105173
+   "bytes": 195076
   },
   "raw/latency": {
    "files": 1,
-   "bytes": 145066
+   "bytes": 264814
   },
   "moves": {
-   "files": 90,
-   "bytes": 882313
+   "files": 89,
+   "bytes": 868272
   },
   "agg": {
-   "files": 127,
-   "bytes": 620140
+   "files": 128,
+   "bytes": 625440
   },
   "state": {
    "files": 3,
-   "bytes": 19984
+   "bytes": 12384
   },
-  "total_bytes": 1772676,
-  "git_tracked_bytes": 1522437,
-  "artifact_bytes": 250239
+  "total_bytes": 1965986,
+  "git_tracked_bytes": 1506096,
+  "artifact_bytes": 459890
  },
- "ids_pruned": 68,
- "ids_kept": 1028,
+ "ids_pruned": 1028,
+ "ids_kept": 628,
  "duplicates_store": 0,
- "restored_ids": 336,
+ "restored_ids": 1028,
  "run_sec": 1500,
  "sample_sec": 15,
- "finished_at": "2027-01-01T03:05:47.176478+00:00"
+ "finished_at": "2027-01-01T13:04:57.033583+00:00"
 }
