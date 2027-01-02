@@ -1,46 +1,47 @@
 {
- "snapshots": 568,
+ "snapshots": 816,
  "duplicates": 0,
  "markets": 36,
  "assets": 4,
  "by_window": {
   "5m": 240,
-  "15m": 248,
-  "60m": 80
+  "15m": 240,
+  "60m": 336
  },
  "quality": {
-  "DEGRADED": 168,
+  "DEGRADED": 171,
   "INCOMPLETE": 108,
-  "GOOD": 292
+  "GOOD": 525,
+  "INVALID": 12
  },
- "latency_events": 568,
- "moves": 36,
- "ref_missing": 0,
+ "latency_events": 816,
+ "moves": 33,
+ "ref_missing": 12,
  "latency_quality": {
-  "LOW": 568
+  "LOW": 816
  },
  "stale": 0,
  "incomplete": 108,
  "parity": {
-  "checked": 568,
+  "checked": 816,
   "up_mismatch": 0,
   "dn_mismatch": 0,
   "up_missing_live": 0,
   "up_missing_row": 0,
   "dn_missing_live": 0,
   "dn_missing_row": 0,
-  "signal_snapshots": 2,
+  "signal_snapshots": 0,
   "signal_row_incomplete": 0
  },
  "api": {
-  "requests": 1698,
+  "requests": 2208,
   "failures": 0,
   "retries": 0,
-  "latency_median_ms": 151.8,
-  "latency_max_ms": 591.6
+  "latency_median_ms": 121.5,
+  "latency_max_ms": 456.0
  },
  "shadow": {
-  "snapshots": 184918,
+  "snapshots": 185722,
   "signals": 402,
   "accepted": 94,
   "reduced": 0,
@@ -60,33 +61,33 @@
  "storage": {
   "raw/dna": {
    "files": 1,
-   "bytes": 281844
+   "bytes": 116059
   },
   "raw/latency": {
    "files": 1,
-   "bytes": 373040
+   "bytes": 155752
   },
   "moves": {
-   "files": 89,
-   "bytes": 873269
+   "files": 90,
+   "bytes": 879658
   },
   "agg": {
    "files": 128,
-   "bytes": 625484
+   "bytes": 625507
   },
   "state": {
    "files": 3,
-   "bytes": 11244
+   "bytes": 26748
   },
-  "total_bytes": 2164881,
-  "git_tracked_bytes": 1509997,
-  "artifact_bytes": 654884
+  "total_bytes": 1803724,
+  "git_tracked_bytes": 1531913,
+  "artifact_bytes": 271811
  },
- "ids_pruned": 1388,
- "ids_kept": 568,
+ "ids_pruned": 0,
+ "ids_kept": 1384,
  "duplicates_store": 0,
- "restored_ids": 1388,
+ "restored_ids": 568,
  "run_sec": 1500,
  "sample_sec": 15,
- "finished_at": "2027-01-01T21:42:33.089414+00:00"
+ "finished_at": "2027-01-02T03:04:06.422843+00:00"
 }

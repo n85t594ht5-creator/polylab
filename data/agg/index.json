@@ -888,6 +888,13 @@
    "valid": 1932,
    "moves": 72,
    "raw_present": true
+  },
+  {
+   "day": "2027-01-02",
+   "snapshots": 816,
+   "valid": 804,
+   "moves": 29,
+   "raw_present": true
   }
  ],
  "agg_version": "1"
