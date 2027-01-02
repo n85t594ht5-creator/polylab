@@ -4,7 +4,7 @@
   {
    "area": "Целостность длинной серии",
    "status": "CONFIRMED",
-   "detail": "127 дней, 246793 снимков, валидных 231112 (94%), дублей id 0",
+   "detail": "128 дней, 247609 снимков, валидных 231916 (94%), дублей id 0",
    "note": "",
    "source": "REAL"
   },
@@ -46,7 +46,7 @@
   {
    "area": "60-минутные окна",
    "status": "OBSERVED",
-   "detail": "наблюдений 201, окна за всё время: {'5m': 10629, '15m': 3332, '240m': 89, '60m': 175}",
+   "detail": "наблюдений 201, окна за всё время: {'5m': 10675, '15m': 3347, '240m': 89, '60m': 175}",
    "note": "60-минутные окна наблюдались",
    "source": "REAL"
   },
@@ -60,7 +60,7 @@
   {
    "area": "Покрытие и полнота",
    "status": "SUPPORTED",
-   "detail": "GOOD 100523 · DEGRADED 67293 · INCOMPLETE 61307 · INVALID 15681; активов 4, окон 3, рынков 0",
+   "detail": "GOOD 101048 · DEGRADED 67464 · INCOMPLETE 61415 · INVALID 15693; активов 4, окон 3, рынков 0",
    "note": "INVALID = не получена опорная цена; нулями не заменяется",
    "source": "REAL"
   },
@@ -73,41 +73,41 @@
   }
  ],
  "coverage": {
-  "total_snapshots": 246793,
-  "valid": 231112,
-  "GOOD": 100523,
-  "DEGRADED": 67293,
-  "INCOMPLETE": 61307,
-  "INVALID": 15681,
+  "total_snapshots": 247609,
+  "valid": 231916,
+  "GOOD": 101048,
+  "DEGRADED": 67464,
+  "INCOMPLETE": 61415,
+  "INVALID": 15693,
   "by_asset": {
-   "BTC": 61810,
-   "ETH": 61669,
-   "SOL": 61687,
-   "XRP": 61627
+   "BTC": 62014,
+   "ETH": 61873,
+   "SOL": 61891,
+   "XRP": 61831
   },
   "by_window": {
-   "15m": 107362,
-   "5m": 128769,
-   "60m": 10662
+   "15m": 107602,
+   "5m": 129009,
+   "60m": 10998
   },
   "unique_markets": 0,
   "feature_availability_share": {
-   "acceleration": 0.6727,
+   "acceleration": 0.673,
    "book_ts_up": 1.0,
-   "depth_10_up": 0.7038,
-   "depth_1_up": 0.8648,
-   "imbalance_up": 0.7299,
+   "depth_10_up": 0.7041,
+   "depth_1_up": 0.8651,
+   "imbalance_up": 0.7304,
    "liquidity": 1.0,
    "market_volume": 0.0,
-   "spread_up": 0.7299,
-   "volatility": 0.7476
+   "spread_up": 0.7304,
+   "volatility": 0.7479
   },
-  "raw_present_days": 123,
+  "raw_present_days": 124,
   "truncated_days": 0,
-  "incomplete_rebuild_days": 118,
+  "incomplete_rebuild_days": 119,
   "duplicate_ids": 0,
-  "missing_reference_prices": 15681,
+  "missing_reference_prices": 15693,
   "missing_volume": "UNAVAILABLE (источник не отдаёт)"
  },
- "built_at": "2027-01-01T23:33:31Z"
+ "built_at": "2027-01-02T06:03:00Z"
 }
